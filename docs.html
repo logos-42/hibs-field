@@ -48,9 +48,9 @@
       <p class="kicker" data-zh="— Docs · 文档区" data-en="— Docs · Documents">— Docs · 文档区</p>
       <h1 class="display" data-zh="文档" data-en="Docs">文档</h1>
       <p class="lede"
-         data-zh="这里是目录:左侧切换,每一项都有自己的地址,可以直接分享。前三项来自本仓的形式化与数值验证,第四项&lt;strong&gt;声子&lt;/strong&gt;是量级换算,第五项是&lt;strong&gt;外部文献地图&lt;/strong&gt;,第六项&lt;strong&gt;μ 动力学&lt;/strong&gt;回到形式化 + 数值验证 —— 三类内容的证据强度不一样,每一项开头都写明了。"
-         data-en="Four ledgers live here. Switch on the left; each ledger has its own URL and can be shared directly. The first three come from this repository's formalisation and numerical checks; the fourth — &lt;strong&gt;phonons&lt;/strong&gt; — is order-of-magnitude arithmetic, the fifth is an &lt;strong&gt;external literature map&lt;/strong&gt;, and the sixth — &lt;strong&gt;μ dynamics&lt;/strong&gt; — returns to formalisation plus numerical checks; the three kinds of evidence differ, and each entry says so at the top."
-         data-html="1">这里是目录:左侧切换,每一项都有自己的地址,可以直接分享。前三项来自本仓的形式化与数值验证,第四项<strong>声子</strong>是量级换算,第五项是<strong>外部文献地图</strong>,第六项<strong>μ 动力学</strong>回到形式化 + 数值验证 —— 三类内容的证据强度不一样,每一项开头都写明了。</p>
+         data-zh="这里是目录:左侧切换,每一项都有自己的地址,可以直接分享。前三项来自本仓的形式化与数值验证,第四项&lt;strong&gt;声子&lt;/strong&gt;是量级换算,第五项是&lt;strong&gt;外部文献地图&lt;/strong&gt;,第六项&lt;strong&gt;μ 动力学&lt;/strong&gt;回到形式化 + 数值验证 —— 三类内容的证据强度不一样,每一项开头都写明了。第七项<strong>双流环产生的引力场</strong>与前三项同级,给的是<strong>几何要求</strong>:两个反向环流的半径与平面要对齐到什么程度,引力场才做得出来。"
+         data-en="Four ledgers live here. Switch on the left; each ledger has its own URL and can be shared directly. The first three come from this repository's formalisation and numerical checks; the fourth — &lt;strong&gt;phonons&lt;/strong&gt; — is order-of-magnitude arithmetic, the fifth is an &lt;strong&gt;external literature map&lt;/strong&gt;, and the sixth — &lt;strong&gt;μ dynamics&lt;/strong&gt; — returns to formalisation plus numerical checks; the three kinds of evidence differ, and each entry says so at the top. The seventh, &lt;strong&gt;the gravity field the two-flow ring produces&lt;/strong&gt;, is on the same footing as the first three and delivers a &lt;strong&gt;geometric requirement&lt;/strong&gt;: how closely the two counter-flowing rings' radii and planes must line up before the gravity field can be produced."
+         data-html="1">这里是目录:左侧切换,每一项都有自己的地址,可以直接分享。前三项来自本仓的形式化与数值验证,第四项<strong>声子</strong>是量级换算,第五项是<strong>外部文献地图</strong>,第六项<strong>μ 动力学</strong>回到形式化 + 数值验证 —— 三类内容的证据强度不一样,每一项开头都写明了。第七项<strong>双流环产生的引力场</strong>与前三项同级,给的是<strong>几何要求</strong>:两个反向环流的半径与平面要对齐到什么程度,引力场才做得出来。</p>
     </div>
 
     <div class="docs" data-docs>
@@ -95,6 +95,12 @@
           <span class="doc-no">06</span>
           <span class="doc-name" data-zh="μ 动力学" data-en="μ Dynamics">μ 动力学</span>
           <span class="doc-meta" data-zh="TD1–TD21 · 2 表" data-en="TD1–TD21 · 2 tables">TD1–TD21 · 2 表</span>
+        </button>
+        <button class="doc-tab" type="button" role="tab" id="tab-two-flow-gravity"
+                aria-selected="false" aria-controls="doc-two-flow-gravity" data-doc="doc-two-flow-gravity">
+          <span class="doc-no">07</span>
+          <span class="doc-name" data-zh="双流环产生的引力场" data-en="The Gravity Field the Two-Flow Ring Produces">双流环产生的引力场</span>
+          <span class="doc-meta" data-zh="引力场 · 6 表" data-en="Gravity field · 6 tables">引力场 · 6 表</span>
         </button>
         </nav>
         </div><!-- /.doc-ledgers -->
@@ -1123,6 +1129,138 @@
 
           <p class="cite-links reveal" style="margin-top:clamp(28px,4vw,44px)">
             <span class=mono style="color:var(--ink-3);font-size:12px;letter-spacing:1px" data-zh="来源 · 本仓形式化 + 数值验证(Hibs-Physics:PlasmaDynamics.lean / MuFieldCoupling.lean / verify_mu_dynamics.py)" data-en="Source · our formalisation plus numerical checks (Hibs-Physics: PlasmaDynamics.lean / MuFieldCoupling.lean / verify_mu_dynamics.py)">来源 · 本仓形式化 + 数值验证(Hibs-Physics:PlasmaDynamics.lean / MuFieldCoupling.lean / verify_mu_dynamics.py)</span>
+            <a href="https://github.com/logos-42/Hibs-Physics" rel="noopener">Hibs-Physics</a>
+          </p>
+      </article>
+
+
+      <!-- ══ 07 · 双流环产生的引力场 ══════════════════════════════════ -->
+      <article class="doc-pane" id="doc-two-flow-gravity" data-doc-pane="doc-two-flow-gravity"
+               role="tabpanel" aria-labelledby="tab-two-flow-gravity" tabindex="0" hidden>
+
+        <section class="band">
+          <nav class="crumbs reveal" aria-label="面包屑">
+            <a href="docs.html" data-zh="文档" data-en="Docs">文档</a>
+            <span class="crumbs-sep" aria-hidden="true">/</span>
+            <span data-zh="07 · 双流环产生的引力场" data-en="07 · The Gravity Field the Two-Flow Ring Produces">07 · 双流环产生的引力场</span>
+          </nav>
+          <div class="section-head reveal">
+            <p class="kicker">— Doc 07 · 形式化 + 数值验证</p>
+            <h2 class="display" data-zh="双流环产生的引力场" data-en="The Gravity Field the Two-Flow Ring Produces">双流环产生的引力场</h2>
+          <p class="section-lede reveal" data-html="1" data-zh="两个反向环流怎么把引力场做出来:判据是它们&lt;strong&gt;把目标区的空间流抹平了多少&lt;/strong&gt;,输出是 μ 与引力响应。这一册给的是&lt;strong&gt;几何要求&lt;/strong&gt; —— 半径要对齐到什么程度、平面要共到什么程度,以及为什么&lt;strong&gt;半径不该按场反位形来挑&lt;/strong&gt;。" data-en="How two counter-flowing rings produce a gravity field: the criterion is &lt;strong&gt;how much of the target region's space flow they flatten&lt;/strong&gt;, and the output is μ and the gravity response. What this entry delivers is the &lt;strong&gt;geometric requirement&lt;/strong&gt; — how closely the radii and the planes must match, and why the &lt;strong&gt;radii should not be chosen for field reversal&lt;/strong&gt;.">两个反向环流怎么把引力场做出来:判据是它们<strong>把目标区的空间流抹平了多少</strong>,输出是 μ 与引力响应。这一册给的是<strong>几何要求</strong> —— 半径要对齐到什么程度、平面要共到什么程度,以及为什么<strong>半径不该按场反位形来挑</strong>。</p>
+          <p class="section-lede reveal" data-html="1" data-zh="证据强度与第 06 册同级:&lt;strong&gt;本仓的形式化 + 数值验证&lt;/strong&gt;。链上每一环都是已证的定理或已证的公设,这一册只把它们组装成一次可以复算的扫描。" data-en="Evidence strength matches entry 06: &lt;strong&gt;formalisation plus numerical checks&lt;/strong&gt; in this repository. Every link in the chain is an already-proved theorem or postulate; this entry only assembles them into a single recomputable sweep.">证据强度与第 06 册同级:<strong>本仓的形式化 + 数值验证</strong>。链上每一环都是已证的定理或已证的公设,这一册只把它们组装成一次可以复算的扫描。</p>
+          </div>
+        </section>
+
+        <section class="band" id="g2-why">
+          <div class="section-head reveal">
+            <p class="kicker">— 01 · 为什么</p>
+            <h2 class="section-title" data-zh="要的是引力场,不是场反位形" data-en="What We Want Is the Gravity Field, Not a Field-Reversed Configuration">要的是引力场,不是场反位形</h2>
+          </div>
+          <p class="section-lede reveal" data-html="1" data-zh="这一册与第 02 册的分工:第 02 册画环的几何,这一册回答「两个环怎么把引力场做出来」。两个反向环流的&lt;strong&gt;用途是抹平空间流的梯度&lt;/strong&gt; —— 在这个框架里,引力 = 空间流动的不均匀性,所以「控制引力」就是「控制流动的梯度结构」。" data-en="This entry and entry 02 divide the work: entry 02 draws the ring geometry, this one answers how two rings produce a gravity field. The purpose of the two counter-flowing rings is to &lt;strong&gt;flatten the gradient of the space flow&lt;/strong&gt; — in this framework gravity is the non-uniformity of that flow, so controlling gravity means controlling the gradient structure.">这一册与第 02 册的分工:第 02 册画环的几何,这一册回答「两个环怎么把引力场做出来」。两个反向环流的<strong>用途是抹平空间流的梯度</strong> —— 在这个框架里,引力 = 空间流动的不均匀性,所以「控制引力」就是「控制流动的梯度结构」。</p>
+          <p class="section-lede reveal" data-html="1" data-zh="此前这条线是按&lt;strong&gt;磁约束与场反位形&lt;/strong&gt;做的 —— 中性面、分界面、闭合磁面。那些量本身没错,但它们描述的是&lt;strong&gt;磁位形&lt;/strong&gt;,不是目标:场反位形只是在讲环流时顺手引来的参照,而&lt;strong&gt;两条目标对环的要求正好相反&lt;/strong&gt;(见 06)。" data-en="An earlier pass at this line worked on &lt;strong&gt;magnetic confinement and field reversal&lt;/strong&gt; — neutral surfaces, separatrices, closed flux surfaces. Those quantities are not wrong, but they describe a &lt;strong&gt;magnetic configuration&lt;/strong&gt;, which is not the goal: field reversal was a reference inherited from the ring-flow literature, and &lt;strong&gt;the two goals pull in opposite directions&lt;/strong&gt; (see 06).">此前这条线是按<strong>磁约束与场反位形</strong>做的 —— 中性面、分界面、闭合磁面。那些量本身没错,但它们描述的是<strong>磁位形</strong>,不是目标:场反位形只是在讲环流时顺手引来的参照,而<strong>两条目标对环的要求正好相反</strong>(见 06)。</p>
+        </section>
+
+        <section class="band" id="g2-criterion">
+          <div class="section-head reveal">
+            <p class="kicker">— 02 · 判据</p>
+            <h2 class="section-title" data-zh="判据:两股反向环流把目标区抹平了多少" data-en="The Criterion: How Much the Two Counter-Flows Flatten the Target Region">判据:两股反向环流把目标区抹平了多少</h2>
+          </div>
+          <div class="table-wrap reveal" style="margin-top:clamp(24px,3.4vw,38px)">
+            <table class="doc">
+              <caption data-zh="链上的每一环都是已证的,这一册只做组装" data-en="Every link in the chain is already proved; this entry only assembles them">链上的每一环都是已证的,这一册只做组装</caption>
+              <thead><tr><th>环节</th><th>内容</th></tr></thead>
+              <tbody><tr><td>SLS6</td><td>引力 = 空间流动的非均匀性</td></tr><tr><td><strong>GCA2</strong></td><td><strong>命题「A 内引力关闭」⟺ Q_A = 0</strong>(该区域流动起伏被抹平)</td></tr><tr><td>PA3</td><td>双流形叠加:两股流的空间场线性相加 C = C_1 + C_2</td></tr><tr><td><strong>DR2b</strong></td><td><strong>反向环流抵消:两个环的环量等大反号</strong> ⟹ 环流速度不是自由参数</td></tr><tr><td>MUFC</td><td>μ ← μ + η(1−μ),增益 η = 抹平进展 = 1 − Q_A(v)/Q_A(v_0)</td></tr><tr><td>AMC1</td><td>有效质量 m_eff = s(1−μ) ⟹ 引力响应按 (1−μ) 缩小</td></tr></tbody>
+            </table>
+          </div>
+          <p class="section-lede reveal" data-html="1" data-zh="把这几环接起来,「两个环产生多少引力场」就变成一个&lt;strong&gt;可算的数&lt;/strong&gt;:&lt;span class=mono&gt;η = 1 − Q_A(C_Cu + C_H) / Q_A(C_Cu)&lt;/span&gt; —— 加上第二环之后,目标区 A 的流动起伏被消掉了几成。再经 &lt;span class=mono&gt;μ_n = 1 − (1−η)ⁿ&lt;/span&gt; 与 &lt;span class=mono&gt;m_eff = s(1−μ)&lt;/span&gt;,得到&lt;strong&gt;引力响应&lt;/strong&gt; &lt;span class=mono&gt;(1 − η)ⁿ&lt;/span&gt;。" data-en="Wiring these together turns how much gravity field two rings produce into a &lt;strong&gt;computable number&lt;/strong&gt;: &lt;span class=mono&gt;η = 1 − Q_A(C_Cu + C_H) / Q_A(C_Cu)&lt;/span&gt; — the fraction of the target region's flow fluctuation that the second ring removes. Through &lt;span class=mono&gt;μ_n = 1 − (1−η)ⁿ&lt;/span&gt; and &lt;span class=mono&gt;m_eff = s(1−μ)&lt;/span&gt; this yields the &lt;strong&gt;gravity response&lt;/strong&gt; &lt;span class=mono&gt;(1 − η)ⁿ&lt;/span&gt;.">把这几环接起来,「两个环产生多少引力场」就变成一个<strong>可算的数</strong>:<span class=mono>η = 1 − Q_A(C_Cu + C_H) / Q_A(C_Cu)</span> —— 加上第二环之后,目标区 A 的流动起伏被消掉了几成。再经 <span class=mono>μ_n = 1 − (1−η)ⁿ</span> 与 <span class=mono>m_eff = s(1−μ)</span>,得到<strong>引力响应</strong> <span class=mono>(1 − η)ⁿ</span>。</p>
+          <p class="section-lede reveal" data-html="1" data-zh="口径写在前面:环流⟹空间流用的是标准涡丝速度律(与磁场同一个积分形式),这是&lt;strong&gt;结构对应&lt;/strong&gt;,不是本仓推出的新物理;环量的&lt;strong&gt;绝对幅度也不由框架决定&lt;/strong&gt;,只有两个环的比值被 DR2b 锁死。所以下面所有数都是&lt;strong&gt;几何效率&lt;/strong&gt;,不是时间尺度。" data-en="Stated up front: the step from circulation to space flow uses the standard vortex-filament velocity law (the same integral form as magnetostatics); that is a &lt;strong&gt;structural correspondence&lt;/strong&gt;, not new physics derived here. The &lt;strong&gt;absolute magnitude of the circulation is not fixed&lt;/strong&gt; by the framework either — only the ratio between the two rings is pinned by DR2b. Every number below is therefore a &lt;strong&gt;geometric efficiency&lt;/strong&gt;, not a timescale.">口径写在前面:环流⟹空间流用的是标准涡丝速度律(与磁场同一个积分形式),这是<strong>结构对应</strong>,不是本仓推出的新物理;环量的<strong>绝对幅度也不由框架决定</strong>,只有两个环的比值被 DR2b 锁死。所以下面所有数都是<strong>几何效率</strong>,不是时间尺度。</p>
+        </section>
+
+        <section class="band" id="g2-result">
+          <div class="section-head reveal">
+            <p class="kicker">— 03 · 结果</p>
+            <h2 class="section-title" data-zh="同半径精确抵消;按场反位形挑的几何反而不抵消" data-en="Matched Radii Cancel Exactly; the Field-Reversal Geometry Does Not Cancel at All">同半径精确抵消;按场反位形挑的几何反而不抵消</h2>
+          </div>
+          <div class="table-wrap reveal" style="margin-top:clamp(24px,3.4vw,38px)">
+            <table class="doc">
+              <caption data-zh="目标区 A(中心区)上的起伏能量与抹平进展" data-en="Fluctuation energy and flattening progress over the target region A (the central region)">目标区 A(中心区)上的起伏能量与抹平进展</caption>
+              <thead><tr><th>几何</th><th>Q_A</th><th>抹平进展</th></tr></thead>
+              <tbody><tr><td>只有外环(Cu)</td><td><span class=mono>3.6875e+02</span></td><td>—(基线)</td></tr><tr><td>只有内环(H)</td><td><span class=mono>1.1055e+04</span></td><td>—</td></tr><tr><td>两环,半径 0.60 / 0.35(按场反位形挑的)</td><td><span class=mono>7.9407e+03</span></td><td><strong><span class=mono>−20.53</span></strong></td></tr><tr><td><strong>两环,半径相同、反向环流</strong></td><td><span class=mono>0.000e+00</span></td><td><strong><span class=mono>1.000000</span></strong></td></tr></tbody>
+            </table>
+          </div>
+          <p class="section-lede reveal" data-html="1" data-zh="两件事都要看清楚。第一,&lt;strong&gt;同半径加反向环流,空间流精确抵消&lt;/strong&gt;(起伏能量归零、η = 1),此时按框架的递推一步就 μ = 1,目标区内引力响应为 0。第二,&lt;strong&gt;按场反位形挑的那对半径(0.60 与 0.35)在目标区 η 是负的(−20.53)&lt;/strong&gt;:加上第二环反而让流动更不均匀 —— 它确实在抵消,只是远远不够,所以那套几何一点引力关闭都拿不到。" data-en="Two things deserve attention. First, &lt;strong&gt;equal radii with opposite circulation cancel the space flow exactly&lt;/strong&gt; (fluctuation energy zero, η = 1), and one step of the framework's recursion then gives μ = 1, i.e. zero gravity response inside the target region. Second, &lt;strong&gt;the radius pair chosen for field reversal (0.60 and 0.35) has a negative η = −20.53&lt;/strong&gt; in that region: adding the second ring makes the flow &lt;em&gt;less&lt;/em&gt; uniform. It does cancel — just far too little — so that geometry buys no gravity shutdown at all.">两件事都要看清楚。第一,<strong>同半径加反向环流,空间流精确抵消</strong>(起伏能量归零、η = 1),此时按框架的递推一步就 μ = 1,目标区内引力响应为 0。第二,<strong>按场反位形挑的那对半径(0.60 与 0.35)在目标区 η 是负的(−20.53)</strong>:加上第二环反而让流动更不均匀 —— 它确实在抵消,只是远远不够,所以那套几何一点引力关闭都拿不到。</p>
+          <div class="table-wrap reveal" style="margin-top:clamp(24px,3.4vw,38px)">
+            <table class="doc">
+              <caption data-zh="把内环半径扫一遍(外环固定 0.60,共面):η 是单峰,峰在半径相同处" data-en="Sweeping the inner radius (outer fixed at 0.60, coplanar): η peaks exactly at equal radii">把内环半径扫一遍(外环固定 0.60,共面):η 是单峰,峰在半径相同处</caption>
+              <thead><tr><th>内环半径 [m]</th><th>0.48</th><th>0.50</th><th>0.56</th><th>0.58</th><th>0.60</th><th>0.62</th><th>0.70</th><th>0.84</th></tr></thead>
+              <tbody><tr><td>η</td><td><span class=mono>−0.008</span></td><td><span class=mono>+0.417</span></td><td><span class=mono>+0.943</span></td><td><span class=mono>+0.988</span></td><td><strong><span class=mono>+1.000</span></strong></td><td><span class=mono>+0.991</span></td><td><span class=mono>+0.856</span></td><td><span class=mono>+0.582</span></td></tr></tbody>
+            </table>
+          </div>
+          <p class="section-lede reveal" data-html="1" data-zh="曲线在半径相等处取到 1,两侧都往下走 —— 也就是说「半径对齐」是流抵消的&lt;strong&gt;充要条件&lt;/strong&gt;,不是「越接近越好」的单调关系;η 归零大致发生在半径差 0.12 m 处。" data-en="The curve reaches 1 where the radii match and falls away on both sides: aligning the radii is a &lt;strong&gt;necessary and sufficient&lt;/strong&gt; condition for the flows to cancel, not a monotone closer-is-better relation. η crosses zero at roughly a 0.12 m radius mismatch.">曲线在半径相等处取到 1,两侧都往下走 —— 也就是说「半径对齐」是流抵消的<strong>充要条件</strong>,不是「越接近越好」的单调关系;η 归零大致发生在半径差 0.12 m 处。</p>
+        </section>
+
+        <section class="band" id="g2-tolerance">
+          <div class="section-head reveal">
+            <p class="kicker">— 04 · 容差</p>
+            <h2 class="section-title" data-zh="容差:径向宽容,轴向苛刻" data-en="Tolerance: Forgiving Radially, Brutal Axially">容差:径向宽容,轴向苛刻</h2>
+          </div>
+          <div class="table-wrap reveal" style="margin-top:clamp(24px,3.4vw,38px)">
+            <table class="doc">
+              <caption data-zh="两个方向各能容忍多少(实测,判据 η ≥ 0.5)" data-en="How much each direction tolerates (measured, at η ≥ 0.5)">两个方向各能容忍多少(实测,判据 η ≥ 0.5)</caption>
+              <thead><tr><th>方向</th><th>抹平进展 ≥ 0.5</th><th>抹平进展 ≥ 0.9</th></tr></thead>
+              <tbody><tr><td>径向:内环与外环的半径差</td><td><span class=mono>≤ 0.240 m</span>(外环半径的 40%)</td><td><span class=mono>≤ 0.060 m</span></td></tr><tr><td><strong>轴向:两环的平面错开</strong></td><td><strong><span class=mono>≤ 0.05 m</span></strong></td><td>—</td></tr></tbody>
+            </table>
+          </div>
+          <p class="section-lede reveal" data-html="1" data-zh="轴向细扫(半径相同,只错开平面):错开 0.05 m 时 η 还有 0.787,0.10 m 掉到 0.233,0.20 m 已经是 −1.168。所以「半径对得上」只是第一条;&lt;strong&gt;两个环还必须几乎共面&lt;/strong&gt;(η 不转负大致要错开量小于 0.13 m)。这两条合起来才是装配要求。" data-en="Axial sweep (equal radii, planes offset): at 0.05 m offset η is still 0.787, at 0.10 m it drops to 0.233, and at 0.20 m it is −1.168. Matching the radii is only the first condition; &lt;strong&gt;the two rings must also be nearly coplanar&lt;/strong&gt; (η stays positive only while the offset is under roughly 0.13 m). Together these two are the assembly requirement.">轴向细扫(半径相同,只错开平面):错开 0.05 m 时 η 还有 0.787,0.10 m 掉到 0.233,0.20 m 已经是 −1.168。所以「半径对得上」只是第一条;<strong>两个环还必须几乎共面</strong>(η 不转负大致要错开量小于 0.13 m)。这两条合起来才是装配要求。</p>
+        </section>
+
+        <section class="band" id="g2-curve">
+          <div class="section-head reveal">
+            <p class="kicker">— 05 · 关闭曲线</p>
+            <h2 class="section-title" data-zh="引力关闭曲线:η 为零是硬门槛,但 η 的大小不苛刻" data-en="The Shutdown Curve: η = 0 Is a Hard Floor, but the Size of η Is Forgiving">引力关闭曲线:η 为零是硬门槛,但 η 的大小不苛刻</h2>
+          </div>
+          <div class="table-wrap reveal" style="margin-top:clamp(24px,3.4vw,38px)">
+            <table class="doc">
+              <caption data-zh="达到 μ = 0.99(约束时间 ×10 的那个点)需要施加多少次" data-en="How many applications it takes to reach μ = 0.99 (the point where confinement time goes ×10)">达到 μ = 0.99(约束时间 ×10 的那个点)需要施加多少次</caption>
+              <thead><tr><th>抹平进展</th><th>1.0</th><th>0.99</th><th>0.9</th><th>0.5</th><th>0.2</th></tr></thead>
+              <tbody><tr><td>达到 μ = 0.99 的次数</td><td><strong>一步到 μ = 1</strong></td><td><span class=mono>1.0</span></td><td><span class=mono>2.0</span></td><td><span class=mono>6.6</span></td><td><span class=mono>20.6</span></td></tr></tbody>
+            </table>
+          </div>
+          <p class="section-lede reveal" data-html="1" data-zh="关闭曲线就是 &lt;span class=mono&gt;(1 − η)ⁿ&lt;/span&gt; 这条指数衰减。&lt;strong&gt;门槛在 η 的符号上,不在它的大小上&lt;/strong&gt;:η 只要为正,μ 就一直往 1 推;η 为负(比如上面那套场反位形几何),μ 根本不动 —— 那才是真正的死法。而 η 落在 0.5 也只要七次。" data-en="The shutdown curve is the exponential &lt;span class=mono&gt;(1 − η)ⁿ&lt;/span&gt;. &lt;strong&gt;The gate is the sign of η, not its size&lt;/strong&gt;: as long as η is positive, μ keeps moving toward 1; if η is negative (as with the field-reversal geometry above), μ does not move at all — that is the real failure mode. And an η of 0.5 still gets there in seven applications.">关闭曲线就是 <span class=mono>(1 − η)ⁿ</span> 这条指数衰减。<strong>门槛在 η 的符号上,不在它的大小上</strong>:η 只要为正,μ 就一直往 1 推;η 为负(比如上面那套场反位形几何),μ 根本不动 —— 那才是真正的死法。而 η 落在 0.5 也只要七次。</p>
+        </section>
+
+        <section class="band" id="g2-conflict">
+          <div class="section-head reveal">
+            <p class="kicker">— 06 · 两条目标</p>
+            <h2 class="section-title" data-zh="场反位形要半径不同,引力要半径相同" data-en="Field Reversal Wants Unequal Radii; Gravity Wants Equal Ones">场反位形要半径不同,引力要半径相同</h2>
+          </div>
+          <div class="table-wrap reveal" style="margin-top:clamp(24px,3.4vw,38px)">
+            <table class="doc">
+              <caption data-zh="两条目标对同一个几何开出的相反要求" data-en="Two goals, opposite demands on the same geometry">两条目标对同一个几何开出的相反要求</caption>
+              <thead><tr><th>目标</th><th>对两个环的半径</th><th>原因</th></tr></thead>
+              <tbody><tr><td>场反位形(磁位形)</td><td>必须<strong>不同</strong></td><td>半径相同则两环的轴向场处处抵消,反不出位形</td></tr><tr><td><strong>引力场(本册的目标)</strong></td><td>必须<strong>相同</strong></td><td>半径不同则两股流的空间场抵消不干净,η 上不去</td></tr></tbody>
+            </table>
+          </div>
+          <p class="section-lede reveal" data-html="1" data-zh="这是这一册最重要的结论,也是「要引力场、不要场反位形」这句话的直接后果:&lt;strong&gt;环的半径不该按场反位形来挑&lt;/strong&gt;。径向与轴向两条容差(04)才是定几何的依据;把磁位形的要求套上去,恰好会落在 η 为负的那一侧。" data-en="This is the entry's most important conclusion, and it is what the sentence we want the gravity field, not field reversal translates into: &lt;strong&gt;the ring radii should not be chosen for field reversal&lt;/strong&gt;. The radial and axial tolerances (04) are what should fix the geometry; imposing the magnetic-configuration requirement lands you precisely on the side where η is negative.">这是这一册最重要的结论,也是「要引力场、不要场反位形」这句话的直接后果:<strong>环的半径不该按场反位形来挑</strong>。径向与轴向两条容差(04)才是定几何的依据;把磁位形的要求套上去,恰好会落在 η 为负的那一侧。</p>
+        </section>
+
+        <section class="band" id="g2-limits">
+          <div class="section-head reveal">
+            <p class="kicker">— 07 · 边界</p>
+            <h2 class="section-title" data-zh="这一册能说什么,不能说什么" data-en="What This Entry Does and Does Not Say">这一册能说什么,不能说什么</h2>
+          </div>
+          <dl class="spec-list reveal">
+            <div><dt data-zh="环流到空间流是结构对应" data-en="Circulation to space flow is a structural correspondence">环流到空间流是结构对应</dt><dd data-zh="用的是标准涡丝速度律(与磁场同一个积分形式)。流场的绝对幅度不由框架决定,只有两个环的比值被 DR2b 锁死 ⟹ 本册给的是几何效率,不是时间尺度。" data-en="It uses the standard vortex-filament velocity law (the same integral form as magnetostatics). The absolute magnitude of the flow is not fixed by the framework; only the ratio between the two rings is pinned by DR2b. So this entry gives a geometric efficiency, not a timescale.">用的是标准涡丝速度律(与磁场同一个积分形式)。流场的绝对幅度不由框架决定,只有两个环的比值被 DR2b 锁死 ⟹ 本册给的是几何效率,不是时间尺度。</dd></div>
+            <div><dt data-zh="η 的定义是模型选择" data-en="The definition of η is a model choice">η 的定义是模型选择</dt><dd data-zh="把增益定义成抹平进展(第 06 册 TD11–TD18)本身是模型选择,不是从物理推出的;因此「几何能给多少 η」可算,「多久给到」不可算。" data-en="Defining the gain as the flattening progress (entry 06, TD11–TD18) is itself a model choice rather than a derivation; so how much η a geometry can deliver is computable, and how long it takes is not.">把增益定义成抹平进展(第 06 册 TD11–TD18)本身是模型选择,不是从物理推出的;因此「几何能给多少 η」可算,「多久给到」不可算。</dd></div>
+            <div><dt data-zh="仍是缺口" data-en="Still open">仍是缺口</dt><dd data-zh="抹平功率从哪来 = 第二输入缺口(与第 01、06 册同一处);本册没有填它,只把它换成一个能算的问题。目标区取中间一块圆柱(半径 0.30 m、半高 0.26 m)是口径,换形状或换大小 η 会变。" data-en="Where the flattening power comes from is the second input gap (the same one as in entries 01 and 06); this entry does not fill it, it only turns it into something computable. The target region is a cylinder of radius 0.30 m and half-height 0.26 m chosen as a specification; changing its shape or size changes η.">抹平功率从哪来 = 第二输入缺口(与第 01、06 册同一处);本册没有填它,只把它换成一个能算的问题。目标区取中间一块圆柱(半径 0.30 m、半高 0.26 m)是口径,换形状或换大小 η 会变。</dd></div>
+            <div><dt data-zh="没有新的物理机制" data-en="No new physical mechanism">没有新的物理机制</dt><dd data-zh="全部结论 = 已证链条的组装 + 一次数值扫描。不含等离子体动理学与磁流体力学,没有新的物理预言,也不含 μ 的主动产生机制。" data-en="Every conclusion here is an assembly of already-proved links plus one numerical sweep. Plasma kinetics and MHD are not modelled, no new physical prediction is made, and the mechanism that produces μ is not included.">全部结论 = 已证链条的组装 + 一次数值扫描。不含等离子体动理学与磁流体力学,没有新的物理预言,也不含 μ 的主动产生机制。</dd></div>
+            <div><dt data-zh="交付与门" data-en="Deliverables and gates">交付与门</dt><dd data-zh="数值:&lt;span class=mono&gt;scripts/verify_two_flow_ring_gravity.py&lt;/span&gt;(11 条断言 → &lt;span class=mono&gt;artifacts/twoflowring_gravity/&lt;/span&gt;),已挂进形式化仓库的门;11 条全部通过。" data-en="Numerics: &lt;span class=mono&gt;scripts/verify_two_flow_ring_gravity.py&lt;/span&gt; (11 assertions into &lt;span class=mono&gt;artifacts/twoflowring_gravity/&lt;/span&gt;), wired into the formalisation repository's gate suite; all 11 pass.">数值:<span class=mono>scripts/verify_two_flow_ring_gravity.py</span>(11 条断言 → <span class=mono>artifacts/twoflowring_gravity/</span>),已挂进形式化仓库的门;11 条全部通过。</dd></div>
+          </dl>
+        </section>
+
+          <p class="cite-links reveal" style="margin-top:clamp(28px,4vw,44px)">
+            <span class=mono style="color:var(--ink-3);font-size:12px;letter-spacing:1px" data-zh="来源 · 本仓形式化 + 数值验证(Hibs-Physics:verify_two_flow_ring_gravity.py / PlasmaAntiGravity.lean / MuFieldCoupling.lean)" data-en="Source · our formalisation plus numerical checks (Hibs-Physics: verify_two_flow_ring_gravity.py / PlasmaAntiGravity.lean / MuFieldCoupling.lean)">来源 · 本仓形式化 + 数值验证(Hibs-Physics:verify_two_flow_ring_gravity.py / PlasmaAntiGravity.lean / MuFieldCoupling.lean)</span>
             <a href="https://github.com/logos-42/Hibs-Physics" rel="noopener">Hibs-Physics</a>
           </p>
       </article>
