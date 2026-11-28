@@ -47,48 +47,60 @@ bash scripts/deploy.sh
 
 ---
 
-## 目录
+## 文档
 
-```text
-.
-├── index.html                 首页:序厅 → 两条公开技术方向 → FORGE → 当前阶段
-├── about.html                 About:为什么是反引力场,为什么叫无念场 + 三条公开研究方向
-├── hibs.html                  HIBS 团队:三条回路 + 加入方式
-├── progress.html              Progress:当前阶段 + Hopf 纤维已算结果 + FORGE 实测 + 指标口径
-├── docs.html                ★ 理论:三本账(侧边栏切换;含反引力约束装置图与魔角石墨烯七层账本)
-├── style.css                  唯一设计系统(令牌 + 全部组件)
-├── app.js                     交互:语言 / 标签 / 文档区切换(三本账) / 复制 / 滚动揭示 / 移动端导航 / 投递表单
-├── config.json                ★ 站点唯一配置源:投递邮箱 / 后端地址 / 发信地址 / 来源白名单
-├── apply-worker/              投递后端:Cloudflare Worker(校验 + 蜜罐 + send_email 直发)
-├── assets/
-│   ├── manifest.json          每个切片的源图裁剪框 / 尺寸 / 字节 / sha256
-│   ├── figures.manifest.json  ★ 理论页 8 张科学图:源路径 / 源提交号 / 尺寸 / 字节 / sha256(含排除项)
-│   ├── palette.json           色板实测值 + 设计板印刷 hex
-│   ├── hero/  brand/  art/    主视觉 / 品牌 / 插画切片
-│   └── cover/                 点缀素材池:80 张 512×682 笔触封面(来自 bolloon,见 docs/ASSETS.md §7)
-├── icons/                     favicon-32 · apple-touch-icon-180(由 tools/make_icons.py 生成)
-├── docs/
-│   ├── design-brief.md        设计简报(L0 判据:裁决句 / 禁止清单 / 素材七项特征)
-│   ├── DESIGN-PLAN.md         ★ 前端设计计划(实现规范,可直接交给前端 agent)
-│   ├── CONTENT-SOURCES.md     每一句文案的来源(源图 / 展开 / 待填)
-│   ├── ASSETS.md              素材清单与分辨率纪律
-│   ├── RECORDS-LAYER-PLAN.md  ★ 公开记录层设计(首页 #records / records.json / 核验路径 / 验收断言)
-│   ├── FUNDING-JURISDICTION-SCREENING.md  境外募资:法域与主体筛选表(不含任何结论)
-│   ├── GUARDIAN-DESIGN.md     GUARDIAN 候选机制(换人机制 / 绕过风险 / 招募一页纸)
-│   ├── DONATION-FREEZE.md     设计冻结(阶段一六件套:状态机 / 权限矩阵 / 威胁模型 / 迁移 / 分账 / 智能体)
-│   ├── DONATION-FUND-PLAN.md  收款侧实现规范(**当前冻结**:法域未定 + 无独立 GUARDIAN)
-│   └── screenshots/           真浏览器验收产出的截图(五页全页 + 窄屏导航实拍)
-├── tools/
-│   ├── slice_assets.py        海报切片(唯一入口;--all 连备用素材一起切)
-│   ├── make_icons.py          图标生成(第二张源图 → favicon / 顶栏标识 / app icon)
-│   ├── import_covers.py       导入 bolloon 封面图素材池(复制 + 登记 sha256)
-│   ├── import_figures.py      从 logos-42/Hibs-Physics 导入理论页科学图(等比降采样 + 登记 sha256,--check 只校验)
-│   └── instrument_i18n.py     给文案加 data-zh / data-en 双属性
-├── scripts/
-│   ├── verify-site.mjs        零依赖真浏览器验收(CDP 驱动 headless Chrome)
-│   ├── deploy.sh              站点上线(只打包站点需要的文件,含 config.json)
-│   └── deploy-apply.sh        投递后端上线(从 config.json 生成 Worker 配置并部署)
-```
+本仓库的权威文档在 [`docs/`](./docs/),站点页面、素材与设计规范都从那里展开。
+
+### 站点页面
+
+- [首页](./index.html)
+- [关于](./about.html)
+- [HIBS 团队](./hibs.html)
+- [进展](./progress.html)
+- [文档](./docs.html)
+- [样式系统](./style.css)
+- [交互脚本](./app.js)
+
+### 配置与后端
+
+- [站点配置](./config.json)
+- [投递后端](./apply-worker/)
+
+### 设计文档
+
+- [设计简报](./docs/design-brief.md)
+- [前端设计计划](./docs/DESIGN-PLAN.md)
+- [内容来源](./docs/CONTENT-SOURCES.md)
+- [素材清单](./docs/ASSETS.md)
+- [公开记录层](./docs/RECORDS-LAYER-PLAN.md)
+- [法域与主体筛选](./docs/FUNDING-JURISDICTION-SCREENING.md)
+- [GUARDIAN 设计](./docs/GUARDIAN-DESIGN.md)
+- [设计冻结](./docs/DONATION-FREEZE.md)
+- [收款侧实现规范](./docs/DONATION-FUND-PLAN.md)
+- [验收截图](./docs/screenshots/)
+
+### 素材与数据
+
+- [素材目录](./assets/)
+- [切片清单](./assets/manifest.json)
+- [科学图清单](./assets/figures.manifest.json)
+- [色板实测](./assets/palette.json)
+- [主视觉](./assets/hero/)
+- [品牌](./assets/brand/)
+- [插画](./assets/art/)
+- [封面素材池](./assets/cover/)
+- [图标产物](./icons/)
+
+### 工具与脚本
+
+- [海报切片](./tools/slice_assets.py)
+- [图标生成](./tools/make_icons.py)
+- [封面导入](./tools/import_covers.py)
+- [科学图导入](./tools/import_figures.py)
+- [双语属性注入](./tools/instrument_i18n.py)
+- [站点验收](./scripts/verify-site.mjs)
+- [站点部署](./scripts/deploy.sh)
+- [后端部署](./scripts/deploy-apply.sh)
 
 ---
 
