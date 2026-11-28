@@ -13,3 +13,7 @@ dist/
 raw/
 raw_local/
 raw_vault/
+.calude/
+.windsurfer/
+.cursorrules
+.port_sessions/
