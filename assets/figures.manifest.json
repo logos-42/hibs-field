@@ -23,8 +23,8 @@
       "source_repo": "https://github.com/logos-42/Hibs-Physics",
       "source_commit": "d28cd417b3f4d22c01d233204b0f8a70765ef5d1",
       "source_sha256": "fc59e5ef8aae5dfc69348086ad174910b03ea4a249c6af04d014153200b8ae50",
-      "note_zh": "反引力约束聚变环 · 装置系统示意图（三层同心:燃料区 / 双流环 / RMF 线圈）",
-      "note_en": "Anti-gravity confinement ring — three concentric layers (fuel / twin flow rings / RMF coil)"
+      "note_zh": "反引力场约束环 · 装置系统示意图（三层同心:燃料区 / Hopf 纤维 / RMF 线圈）",
+      "note_en": "Anti-gravity confinement ring — three concentric layers (fuel / Hopf fibers / RMF coil)"
     },
     {
       "file": "assets/art/antigravity-mu-window.png",

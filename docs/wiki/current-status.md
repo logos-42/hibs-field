@@ -1,8 +1,8 @@
 ---
-title: HUSHFUSION 消音计划 当前状态
+title: HIBS FIELD 无念场 当前状态
 source: session
 created: 2026-09-17
-last_confirmed: 2026-09-22
+last_confirmed: 2026-11-28
 audience: internal
 stage: draft
 tags: [status]
@@ -11,15 +11,24 @@ status: current
 
 ## 最近更新
 
+- **全站改名与定位改写(2026-11-28)**:需方要求 —— 英文名 **HIBS FIELD**(副标题 Antigravity Field),中文名 **无念场**,这是**反引力场项目**,不再是核聚变项目;图标不换;远程仓库与本地文件夹改为 `hibs-field`。
+  ① Hopf 纤维口径替换(2026-11-28):「双流环 / 双环流」全局改为「Hopf 纤维」,第 07 册 id 改为 `doc-hopf-fiber-gravity`,进展页与关于页的技术方向、图注、来源表、manifest 同步;已归档数值保留,按 Hopf 纤维口径重述。
+  ② 五页站点:品牌字、`<title>`、description、海报 alt、序厅、关于页 h1/自述/命名段、团队页加入标题、进展页边界句、文档页标题、全站页脚全部改新名;英文标语 `Controlled Fusion Through the Silence.` → `Antigravity Field Through Stillness.`;localStorage 键 `hushfusion-lang/theme/doc` → `hibs-field-lang/theme/doc`。
+  ③ 代码与配置:`config.json` 投递域 `hibs-field.alou.onl`、Worker `hibs-field-apply`、站点域 `hibs-field.pages.dev`、部署脚本 `PROJECT=hibs-field`;合约名与 manifest `company` 同步;技术文档中的「聚变/fusion」按同一映射改为「反引力场/Antigravity Field」(`Reciprocal Rank Fusion` 是算法名,保留原文)。
+  ④ 资源版本 `?v=19 → 20` 五页同号;验收 `node scripts/verify-site.mjs` **227/227**(本地,带本地静态服务)。
+  ⑤ 旧海报派生图 `poster-full` / `art-tokamak` / `art-tokamak-wide` / `slogan-cn` / `list-frc` 全部删除,manifest / 切图清单 / 来源表同步清账;图标未动。
+  ⑥ about.html 重写:去掉「海报上的五个支点」与清单图,改为三条公开研究方向(反引力场代数 / Hopf 纤维 / AI 控制)+ 改名节点。progress.html 重写:撤掉聚变实验口径的 8 道门漏斗表(D-D/D-T/中子产额),改为「Hopf 纤维已算结果」一节(η = 1.000000、Q_A = 0.000e+00、容差),保留 FORGE 全部可复核数字。历史日志里 2026-09-26 的漏斗记录不追溯改写。
+  ⑦ 边界:外部文献里的直接引语与期刊名不改写为虚构引用,见 `docs/CONTENT-SOURCES.md` 的边界说明;Cloudflare Pages 项目名与投递域需另在平台侧改,代码已指向新域。
+
 - **公开判决漏斗 + 挂设计契约(2026-09-26)**:需方裁决两条 ——「公开」「要挂」。
   ① 进展页新增「判决漏斗」一节:8 道门表(G0–G7,含人数与**预写失败处置**)、判决期 **15 人·月 = 五年 1.29%**、**G1(M6)生死门**、μ 数量级阶梯(~1e−4 → 1e−3 → 1e−2 → 1e−1),并把「判据规范」这个阶段口径落到了具体是哪一行。
   这一节改变了上一轮的处理方式:上一轮因上游该页 `audience: self` 而未公开其门表,需方裁决后改为公开,页内如实标注了改档来源与时间;表尾仍写明「数目字是排程假设,不是承诺;货币成本按约定不入账」。
-  ② `docs.html` 的「本站所属项目」区新增「设计契约:内部设计判决层(冻结文本)」→ `hushfusion-forge/docs/design-layer.md`;进展页 `#forge` 同步加同一条链接(契约不含内部排期,可公开)。
+  ② `docs.html` 的「本站所属项目」区新增「设计契约:内部设计判决层(冻结文本)」→ `hibs-field-forge/docs/design-layer.md`;进展页 `#forge` 同步加同一条链接(契约不含内部排期,可公开)。
   验收:`verify-site.mjs` 226/226(本地 + 部署后线上);线上读回「判决漏斗 / 15 人·月 / 1.29% / 生死门 / G7 · 35 人 / design-layer.md」逐条命中。
 
 - **接入上游判决层 + 阶段口径改准(2026-09-26)**:需方「Forge 要根据 ProjectionPhysics 项目内部的设计来实现,实现完再把进展页的概念改动」。
   上游 = `logos-42/Hibs-Physics`(本地工作副本 commit `d28cd417b3f4`),其闭式解 PF3 / FC1 / FC4 / FC11b / TD19–TD21
-  已被 Forge 实现成六道可回归的门(`internal/design`,见 `hushfusion-forge` 仓库)并挂上 G17 锚点门。
+  已被 Forge 实现成六道可回归的门(`internal/design`,见 `hibs-field-forge` 仓库)并挂上 G17 锚点门。
   站点侧据此更新三处:
   ① 进展页 `#forge` 增「内部设计判决层」一栏 —— 同一份参考设计的六道门结论:MATBG (N=2) 面外场源(0.12 T)⟹ **无解**(χ_μ = 2.1e−4,μ 窗口关闭);面内场源(1.6 T)⟹ 窗口开(χ_μ = 1.479)但线圈自身峰场 3.416 T 超材料天花板 ⟹ 不成立。这一步把「场均不均匀」换成了装置真正要过的门。
   ② 门数 **16 → 17 道**(新增 G17 内部设计锚点门;首页/进展页/关于页三处同步)。
@@ -32,7 +41,7 @@ status: current
   诊断:**同一句话在一屏内说了八遍** —— 海报标语 / kicker / H1 / 中文副标 / 英文标语 / 两条 lede / 箭头路线 / 滚动展示栏 全在说同一件事,而滚动展示栏的五个词又是下方清单的逐字复制。
   删掉的:滚动展示栏(与下方清单重复)、第二条 lede(第三次复述)、第二个 CTA(与第一个同页)、空 `<figure>`/`<figcaption>`、两个 `.placeholder` 空盒子(关于页「合作与资助 · 待项目方提供」、HIBS 页「岗位 —— 待定」)。
   收敛:首页五个支点 → **两条公开技术方向**(另外三个是动机与愿景,完整五条留在关于页,并给回链)。
-  新增:**FORGE v0.1.0**(`github.com/logos-42/hushfusion-forge`)的实测数字进入站点 —— 首页 `#forge` 一节概述、进展页 `#forge` 全部细节、文档区代码仓库第三行、关于页时间线第二个已发生节点(2026-09-26)。这是站点第一次有**可运行的机器**可发布,不再只有账本与概念。
+  新增:**FORGE v0.1.0**(`github.com/logos-42/hibs-field-forge`)的实测数字进入站点 —— 首页 `#forge` 一节概述、进展页 `#forge` 全部细节、文档区代码仓库第三行、关于页时间线第二个已发生节点(2026-09-26)。这是站点第一次有**可运行的机器**可发布,不再只有账本与概念。
   纪律未破:站点仍只发布已归档的事 —— FORGE 的每个数都带来源、可重算,并连「说到哪没说到哪」一起发布(最优解贴打分点 4.2 mm、很可能不可造)。
   验收:本地 `node scripts/verify-site.mjs` 226/226;部署后对线上重跑 226/226;线上读回逐条核对(见 log.md)。未改 `style.css`/`app.js` ⇒ 五页 `?v=` 保持同号 19。
 
@@ -47,16 +56,16 @@ status: current
 - 前端位置已定(未实现):`当前阶段 → 公开支持 → 页脚`,即 `#status` 之后、`</main>` 之前;
   本轮只落 **`preview` 态**(`config.donate.enabled=false` ⇒ 不显示任何地址与连接钱包按钮);`DESIGN-PLAN.md` §7.7 登记
 - 需方计划原文登记 raw:`internal_sources/donation-plan/donation-plan-ai-draft-20260922.md`
-- 新增第五页「理论」`docs.html`:控制引力场的代数系统(基元 = 起伏能量二次型,布尔 = 层状区域族;三个类比 + 锁定 = 交换子不为零);附 GitHub 来源链接 `logos-42/Hibs-Physics` 与本站 `logos-42/HushFusion`
+- 新增第五页「理论」`docs.html`:控制引力场的代数系统(基元 = 起伏能量二次型,布尔 = 层状区域族;三个类比 + 锁定 = 交换子不为零);附 GitHub 来源链接 `logos-42/Hibs-Physics` 与本站 `logos-42/hibs-field`
 - 五页导航补「理论」入口,`verify-site.mjs` 纳入新页
-- **理论页升级为「三本账」(2026-09-23)`:① 控制引力场的代数系统(原有内容逐字保留)② **反引力约束稳态自维持聚变环**(三层同心装置 / μ 工作区间 / 场反位形 / 三道硬门,FC5 锁定标为未证)③ **魔角石墨烯场天花板**(`1°` 夹角⟹超导但**非常温超导**;七层账本:场天花板→密度→功率→μ 窗口→制冷;面外 0.12 T 下 μ 可行集为**空**——这是唯一的严格证明性结论)
+- **理论页升级为「三本账」(2026-09-23)`:① 控制引力场的代数系统(原有内容逐字保留)② **反引力场约束稳态自维持环**(三层同心装置 / μ 工作区间 / 场反位形 / 三道硬门,FC5 锁定标为未证)③ **魔角石墨烯场天花板**(`1°` 夹角⟹超导但**非常温超导**;七层账本:场天花板→密度→功率→μ 窗口→制冷;面外 0.12 T 下 μ 可行集为**空**——这是唯一的严格证明性结论)
 - 理论页结构:序厅 h1「理论」+ 侧边栏 `role=tablist` 切换三本账;每本账有自己的地址(`#doc-moire` 等),链到册内小节(如 `#boolean`)会自动切回所属那本;窄屏折成横向标签条
 - 文档区分栏(≥1600px):**三本账进容器左侧空白,自己成一栏**,与「本页目录」并排;1599px 及以下退回上下堆叠(不做半挤压)
 - 导航标签与文件名一致:指向 `docs.html` 的标签为**「文档 / Docs」**(2026-09-23 由「理论 / Theory」改)
 - 文档区(2026-09-23 二形态,文件名 `docs.html`):侧栏 = 三本账单选标签 + **本页目录**(按当前册小节生成,配**滚动高亮**);册头有**面包屑**,册末有**上一本/下一本**;
-  **记住上一次读的那一本**(`localStorage['hushfusion-doc']`,地址栏 hash 优先);窄屏:横向标签条 + 目录隐藏 + 上下本纵排
+  **记住上一次读的那一本**(`localStorage['hibs-field-doc']`,地址栏 hash 优先);窄屏:横向标签条 + 目录隐藏 + 上下本纵排
 - 理论页 8 张科学图由 `tools/import_figures.py` 从 `logos-42/Hibs-Physics`(commit `fea6a3e`)导入,逐图 sha256/源提交号在 `assets/figures.manifest.json`;**BOM 报价图排除,金额不入站**
-- 站点四页在线:`https://hushfusion.pages.dev`(资源版本 `?v=15`)
+- 站点四页在线:`https://hibs-field.pages.dev`(资源版本 `?v=15`)
 - 双主题上线:夜(默认)/ 昼,开关在顶栏「中/EN」左边并记忆选择;浏览器 theme-color 同步
 - 配色:夜底取 `assets/cover/thumbnail_375.jpg` 的绿族 `#0E1E05`;昼底 = 浅海蓝绿 `#C9DDD5` + 浅卡其面 `#F4EFE1`(需方 2026-09-17 口径);**强调色 = 图标 logo 的靛蓝**(夜 `#93A4FF` / 昼 `#1B2C7A`)
 - 小字可读性修复:微标签统一 12px / 字重 400 / 字距收敛(小字对比度 5.61 → 8.9:1)
@@ -68,7 +77,7 @@ status: current
 - 关于页新增/补齐「论文与引用」:aiXiv `aixiv.260821.000002`(标题、摘要、关键词、链接 + 复制引用);
   同一篇论文写重复的「理论依据」块已删除
 - HIBS 页「加入」补齐:投递邮箱行由 `config.json` 驱动,附投递表单(失败自动退回 mailto)
-- 投递后端 `hushfusion-apply`(Cloudflare Worker)已部署:**直发已打通** —— 发信域 `hushfusion.alou.onl`,
+- 投递后端 `hibs-field-apply`(Cloudflare Worker)已部署:**直发已打通** —— 发信域 `hibs-field.alou.onl`,
   收件人 `yuanjieliu65@gmail.com`(已验证目的地地址 + 绑定 `allowed_destination_addresses` 白名单)
 - `config.json` = 站点唯一配置源(投递邮箱 / 后端地址 / 发信地址 / 来源白名单);改邮箱只改 `apply.to`
 - 验收:本地 151/151、线上 151/151(每页 7 项主题断言 + 3 项图标断言);投递端到端自检(真浏览器填表 → Worker → 邮箱)通过
@@ -92,10 +101,10 @@ status: current
 - 可保留的降级路线:**`ResearchRecordAnchor`** —— 只锚定报告/提案/对账表哈希,无 `payable`/`receive`、不显示地址、不连钱包;首页区块可改成「公开记录」
 - 余下待拍板 14 项 + 冻结文档 7 项:`docs/DONATION-FUND-PLAN.md` §13 · `docs/DONATION-FREEZE.md` §十一
 - 合作与资助(合作机构 / 资助来源):`about.html#timeline`
-- 文档区(`docs.html`)是**目录切换**的文档区:①`#doc-gravity-control` 控制引力场的代数系统 ②`#doc-antigravity` 反引力约束聚变环 ③`#doc-moire` 魔角石墨烯场天花板 ④`#doc-phonon` 声子能帮上什么 —— 每一项都有独立地址,可直接分享
+- 文档区(`docs.html`)是**目录切换**的文档区:①`#doc-gravity-control` 控制引力场的代数系统 ②`#doc-antigravity` 反引力场约束环 ③`#doc-moire` 魔角石墨烯场天花板 ④`#doc-phonon` 声子能帮上什么 —— 每一项都有独立地址,可直接分享
 - 第 ④ 项的证据强度与前三项**不同**:它是教科书公式 + 实测文献的量级换算,不是本仓形式化产物(逐条出处:`docs/CONTENT-SOURCES.md` §六)
 - 第 ⑥ 项 `#doc-mu-dynamics`「μ 动力学」是**本仓形式化 + 数值验证**(与前三项同级):状态方程 TD1–TD10 / 场控制桥 TD11–TD18 / 顺序不可交换 TD15–TD17 / 接 FRC 的窗口关闭步 TD19–TD21(η=0.05、D-T ⟹ 第 165 步);页面正文写明「模型选择」与「无新物理预言」(出处见 `docs/CONTENT-SOURCES.md` §八)
-- 第 ⑤ 项 `#doc-landscape`「近十年聚变地图」是**外部文献地图**(2016–2026):关键节点时间线、共识三档、八个未知量、**本项目的落点与四条差异化** —— 不含本仓形式化结论,数字只保留核到一手出处的(逐条出处:`docs/CONTENT-SOURCES.md` §七;被剔除的断言同页列明)
+- 第 ⑤ 项 `#doc-landscape`「近十年反引力场地图」是**外部文献地图**(2016–2026):关键节点时间线、共识三档、八个未知量、**本项目的落点与四条差异化** —— 不含本仓形式化结论,数字只保留核到一手出处的(逐条出处:`docs/CONTENT-SOURCES.md` §七;被剔除的断言同页列明)
 - 时变引力场的「公开细节」与关键指标数值:`progress.html#tech`
 - 岗位参数(级别 / 人数 / 地点 / 待遇,措辞已改「待定」):`hibs.html#join`
 - 三条回路的职责说明(各一句话):`hibs.html#team`
@@ -106,12 +115,12 @@ status: current
 
 - 无(本站为品牌站;实验与指标类内容一律留占位,不编造)
 
-## 文档区第 07 册：双流环产生的引力场（2026-10-02）
+## 文档区第 07 册：Hopf 纤维产生的反引力场（2026-10-02）
 
-- `docs.html#doc-two-flow-gravity`：**两个反向环流怎么把引力场做出来** —— 判据
+- `docs.html#doc-hopf-fiber-gravity`：**Hopf 纤维产生的反引力场 —— 链接的纤维对怎么把引力场做出来** —— 判据
   `η = 1 − Q_A(C_Cu+C_H)/Q_A(C_Cu)`（GCA2：目标区内引力关闭 ⟺ 起伏能量归零），
   经 `μ_n = 1 − (1−η)ⁿ` 与 `m_eff = s(1−μ)` 给出引力响应 `(1−η)ⁿ`。
-- **公开数字**：同半径 + 反向环流 ⟹ 空间流精确抵消（Q_A = 0.000e+00，**η = 1.000000**，一步 μ = 1）；
+- **公开数字**：同半径 + 反向链接 ⟹ 空间流精确抵消（Q_A = 0.000e+00，**η = 1.000000**，一步 μ = 1）；
   按场反位形挑的半径对（0.60 / 0.35）在目标区 **η = −20.53**；η(R_H) **单峰**、峰在半径相同处；
   **容差**：径向 ≤ 0.240 m（η≥0.5，η≥0.9 需 ≤ 0.060 m）、**轴向 ≤ 0.05 m**；
   达 μ = 0.99 的次数：η = 1 一步 / 0.99→1.0 / 0.9→2.0 / 0.5→6.6 / 0.2→20.6。

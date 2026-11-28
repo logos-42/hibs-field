@@ -41,14 +41,14 @@ out.write_text(f'''// 本文件由 scripts/deploy-apply.sh 从仓库根 config.j
 }}
 ''', encoding='utf-8')
 print(f"  ✓ apply-worker/wrangler.jsonc(收件人 {a['to']} / 发信域 {a['sendingDomain']} / Worker {a['worker']})")
-pathlib.Path('/tmp/hushfusion-apply.env').write_text(
+pathlib.Path('/tmp/hibs-field-apply.env').write_text(
     f"WORKER={a['worker']}\nENDPOINT={a['endpoint']}\nSENDING_DOMAIN={a['sendingDomain']}\nTO={a['to']}\n",
     encoding='utf-8')
 PY
 
 # shellcheck disable=SC1091
-source /tmp/hushfusion-apply.env
-rm -f /tmp/hushfusion-apply.env
+source /tmp/hibs-field-apply.env
+rm -f /tmp/hibs-field-apply.env
 
 # 发信域状态用 OAuth 的 CLI 查不到(Cloudflare 的开放测试期对这个接口返回 2036 Unauthorized,
 # 2026-09-17 实测),所以这里不猜状态:两台硬约束写在下面,发信是否真通以 TEST=1 的自检为准。
@@ -87,8 +87,8 @@ fi
 
 BASE="${ENDPOINT%/api/apply}"
 echo "→ 线上健康检查 $BASE/api/health"
-CODE="$(curl -s -o /tmp/hushfusion-apply-health.txt -w '%{http_code}' "$BASE/api/health" || echo 000)"
-cat /tmp/hushfusion-apply-health.txt 2>/dev/null || true
+CODE="$(curl -s -o /tmp/hibs-field-apply-health.txt -w '%{http_code}' "$BASE/api/health" || echo 000)"
+cat /tmp/hibs-field-apply-health.txt 2>/dev/null || true
 echo
 if [ "$CODE" = "200" ]; then
   echo "  ✓ 后端在线,$BASE/api/apply 可用"

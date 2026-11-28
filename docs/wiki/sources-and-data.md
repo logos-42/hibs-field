@@ -14,7 +14,7 @@ status: current
 raw 根目录建议：
 
 ```text
-../hushfusion_raw/
+../hibs-field_raw/
 ```
 
 GitHub 里只保留 manifest 和编译结果。
@@ -42,7 +42,7 @@ python3 scripts/delta_compile.py --write-drafts
 | 站点图标 `icons/` | 2 | 需方（logo 派生） | compiled | index.html / icons/ |
 | 图标源图（logo） | 1 | 需方 | compiled | icons/ + assets/brand/ |
 
-**两张源图**：手绘海报 `clip_20260917_101147_1.png`、消音波形标识 `logo-wave-1254.png`；
+**两张源图**：手绘海报 `clip_20260917_101147_1.png`、波形标识 `logo-wave-1254.png`；
 其余均为其确定性切片或项目自带素材池，**没有第三个来源**。
 
 > 新增图片素材时：先登记 manifest（`status` 按新入库给 `new`），再跑

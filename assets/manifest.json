@@ -7,54 +7,6 @@
   ],
   "assets": [
     {
-      "file": "assets/hero/poster-full.png",
-      "src_box": [
-        0,
-        0,
-        1312,
-        497
-      ],
-      "size": [
-        1312,
-        497
-      ],
-      "note": "整幅手绘海报(品牌主视觉,含字)",
-      "sha256": "94f6fad31813431ca2f2cd0ef0ee7c26a0f22693cfff1afb6a3c92255e202a53",
-      "bytes": 1202852
-    },
-    {
-      "file": "assets/hero/art-tokamak.png",
-      "src_box": [
-        520,
-        0,
-        1312,
-        497
-      ],
-      "size": [
-        792,
-        497
-      ],
-      "note": "海报右侧纯画面(反应堆+屋顶少年,含海报角标与批注)",
-      "sha256": "165570b6821b8ee7891c1f93c815327d21abee406d6c44cdd8dae0a6597e59cf",
-      "bytes": 796469
-    },
-    {
-      "file": "assets/hero/art-tokamak-wide.png",
-      "src_box": [
-        556,
-        200,
-        1312,
-        497
-      ],
-      "size": [
-        756,
-        297
-      ],
-      "note": "海报右侧横裁(避开角标与批注,宽幅插图用)",
-      "sha256": "6af4bbcfb3d1d3c2ae8c31c4e1e79b8ab396cefc9327065aba1a8d02a106d32c",
-      "bytes": 462532
-    },
-    {
       "file": "assets/art/plasma-ring.png",
       "src_box": [
         690,
@@ -69,38 +21,6 @@
       "note": "桌面稿内的 FRC 等离子环插画",
       "sha256": "845a3d7ef0b982bc229a9b1e1ec22df37c2dbbf5a91a6c49fdb6e0ceaf2ced3e",
       "bytes": 68743
-    },
-    {
-      "file": "assets/brand/slogan-cn.png",
-      "src_box": [
-        96,
-        214,
-        358,
-        305
-      ],
-      "size": [
-        262,
-        91
-      ],
-      "note": "中文标语 消音计划 / 在寂静中,点燃星辰。",
-      "sha256": "2d81aa68661df4d2348b9da5a1f37c4c908f861e6db5acd914a1d609ff7d1183",
-      "bytes": 37020
-    },
-    {
-      "file": "assets/brand/list-frc.png",
-      "src_box": [
-        36,
-        331,
-        196,
-        419
-      ],
-      "size": [
-        160,
-        88
-      ],
-      "note": "要点清单 FRC·AI Control·…",
-      "sha256": "27a95cae5b66f0fee04b5387b926f4dae723a2ea3ea393c2be1865bc3bc150c7",
-      "bytes": 23777
     },
     {
       "file": "assets/brand/mark-bolt--white.png",

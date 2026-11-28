@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-HUSHFUSION 图标生成脚本(可复现)
+HIBS FIELD 图标生成脚本(可复现)
 --------------------------------
-唯一源图:`<raw_root>/internal_sources/logo/logo-wave-1254.png`(需方 2026-09-17 提供的消音波形图标)
+唯一源图:`<raw_root>/internal_sources/logo/logo-wave-1254.png`(需方 2026-09-17 提供的波形图标)
 
 本脚本只做「去底 + 裁到内容 + 居中留白 + 缩放 + 记录 sha256」,不生成任何臆造的图形。
 产出(站点所有出现图标的位置):
@@ -51,7 +51,7 @@ except ImportError:  # pragma: no cover
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 RAW_ROOT = pathlib.Path(os.environ.get("PROJECT_RAW_ROOT",
-                                       ROOT.parent / "hushfusion_raw")).expanduser().resolve()
+                                       ROOT.parent / "hibs-field_raw")).expanduser().resolve()
 DEFAULT_SOURCE = RAW_ROOT / "internal_sources" / "logo" / "logo-wave-1254.png"
 
 # 顶栏标识的导出边长:显示 26px,256px 导出 ≈ 10x,任何 DPR 都够;要更大用 --mark-px

@@ -1,4 +1,4 @@
-# HUSHFUSION 公开支持 / Open Research Fund —— 实现设计
+# HIBS FIELD 公开支持 / Open Research Fund —— 实现设计
 
 | | |
 |:--|:--|
@@ -39,7 +39,7 @@
 
 ---
 
-## 二 合约 v1 规范 `HushFusionDonationVault`
+## 二 合约 v1 规范 `HibsFieldDonationVault`
 
 ### 2.1 接口(签名级)
 
@@ -47,7 +47,7 @@
 // SPDX-License-Identifier: MIT          // ← 待拍板,见 §13-6
 pragma solidity 0.8.24;                   // evm_version 与 Base 支持范围对齐,部署前实测并写死
 
-contract HushFusionDonationVault is Pausable, AccessControl {
+contract HibsFieldDonationVault is Pausable, AccessControl {
     bytes32 public constant GOVERNOR_ROLE = keccak256("GOVERNOR_ROLE"); // 只授给当前 Safe
     bytes32 public constant PAUSER_ROLE   = keccak256("PAUSER_ROLE");   // 建议与 GOVERNOR 分离(§2.4)
     bytes32 public constant GUARDIAN_ROLE = keccak256("GUARDIAN_ROLE"); // **必须**:改址执行的前置批准(§2.5)
@@ -231,10 +231,10 @@ contract HushFusionDonationVault is Pausable, AccessControl {
 | 目标 / 预算上限 / 执行方 / 风险 / 验收标准 | ❌ 链下 | 仓库文件 → 哈希上链 |
 | 已用 / 余额(按里程碑) | ⚠️ **多签声明**,不是链上事实 | Safe 声明 + 出账对账 |
 
-因此 v1.1 的 `HushFusionMilestoneRegistry` 只做一件事:**让多签为"这笔出账属于哪个里程碑"背书**,而不是假装它证明了什么。
+因此 v1.1 的 `HibsFieldMilestoneRegistry` 只做一件事:**让多签为"这笔出账属于哪个里程碑"背书**,而不是假装它证明了什么。
 
 ```solidity
-contract HushFusionMilestoneRegistry is AccessControl {
+contract HibsFieldMilestoneRegistry is AccessControl {
     bytes32 public constant ATTESTER_ROLE;   // 只授予 Safe
     event MilestoneOpened(bytes32 indexed id, bytes32 indexed bucket, bytes32 contentHash, uint128 budgetCap);
     event SpendAttested(bytes32 indexed id, uint256 amount, bytes32 safeTxHash, bytes32 evidenceHash);
@@ -279,7 +279,7 @@ curl -s https://mainnet.base.org -X POST -H 'Content-Type: application/json' \
 成本口径(2026-09-22 实测费率):21000 gas × 0.006 gwei = `1.26e-7 ETH ≈ $0.0003`;v1 的 3 万 gas 量级 ≈ `$0.0005`。
 **L1 数据费由钱包结算且本轮无法实测** ⇒ 页面只能写「预估,以钱包显示为准」,**不得**承诺任何绝对金额。
 
-**读链架构(由实测推出)**:`hushfusion-donate` Worker(复用已有 Worker 模式)= 分窗 `getLogs` + 重试 + 结果缓存 + 可选第三方 key;页面优先读 Worker → 失败回落公共 RPC 直读 → 再失败显示「数据暂不可用」,**绝不把上一次的缓存数字当实时值显示**。
+**读链架构(由实测推出)**:`hibs-field-donate` Worker(复用已有 Worker 模式)= 分窗 `getLogs` + 重试 + 结果缓存 + 可选第三方 key;页面优先读 Worker → 失败回落公共 RPC 直读 → 再失败显示「数据暂不可用」,**绝不把上一次的缓存数字当实时值显示**。
 
 ---
 
@@ -329,7 +329,7 @@ curl -s https://mainnet.base.org -X POST -H 'Content-Type: application/json' \
   "chainIdHex": "0x2105",
   "chainName": "Base",
   "rpc": ["https://mainnet.base.org"],
-  "indexer": "https://hushfusion-donate.<account>.workers.dev",
+  "indexer": "https://hibs-field-donate.<account>.workers.dev",
   "explorer": "https://basescan.org",
   "vault": null,
   "treasury": null,          // 只当作"写下来的当前值";真相以链上 treasury() 为准,不一致就报警(§6.5)

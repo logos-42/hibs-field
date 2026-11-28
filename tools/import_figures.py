@@ -49,8 +49,8 @@ CAP = {
 FIGURES = [
     ("artifacts/antigravityconfinement/fig_confinement_ring.png",
      "antigravity-ring.png",
-     "反引力约束聚变环 · 装置系统示意图（三层同心:燃料区 / 双流环 / RMF 线圈）",
-     "Anti-gravity confinement ring — three concentric layers (fuel / twin flow rings / RMF coil)"),
+     "反引力场约束环 · 装置系统示意图（三层同心:燃料区 / Hopf 纤维 / RMF 线圈）",
+     "Anti-gravity confinement ring — three concentric layers (fuel / Hopf fibers / RMF coil)"),
     ("artifacts/antigravityconfinement/fig_mu_working_window.png",
      "antigravity-mu-window.png",
      "反引力约束的 μ 工作区间：τ_E 提升（FC4）与 RMF 天花板 0.99978（FC11）之间",

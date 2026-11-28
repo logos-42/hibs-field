@@ -1,4 +1,4 @@
-# HUSHFUSION 消音计划 — Claude Rules
+# HIBS FIELD 无念场 — Claude Rules
 
 ## Knowledge System
 This project uses a wiki-first knowledge system. Knowledge lives in `docs/wiki/`, not in chat history.
@@ -44,4 +44,4 @@ Normal operations are cheap. Full audit/recompilation are disaster recovery, not
 ## 关联 skill
 
 - `skills_yuanmu` 的 **前端设计方法**(L5 主题与标识):双主题令牌 / 配色决策与对比度表 /
-  小字可读性 / 标识蒙版与两套图标 / 打包与验收纪律 —— 见项目登记表(HUSHFUSION 行)
+  小字可读性 / 标识蒙版与两套图标 / 打包与验收纪律 —— 见项目登记表(HIBS FIELD 行)

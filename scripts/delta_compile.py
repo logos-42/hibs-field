@@ -19,7 +19,7 @@ MANIFEST = ROOT / "manifests" / "raw_sources.csv"
 LOCK_FILE = ROOT / "manifests" / "raw_index.json"
 REPORT_FILE = ROOT / "manifests" / "delta_compile_report.md"
 DRAFT_DIR = WIKI_ROOT / "drafts"
-DEFAULT_RAW_ROOT = (ROOT.parent / "hushfusion_raw").resolve()
+DEFAULT_RAW_ROOT = (ROOT.parent / "hibs-field_raw").resolve()
 FRONTMATTER_RE = re.compile(r"^---\n(.*?)\n---", re.DOTALL)
 SKIP_FILES = {"index.md", "log.md", "README.md", "SCHEMA.md"}
 

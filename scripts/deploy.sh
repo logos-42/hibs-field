@@ -5,13 +5,13 @@
 # 这样线上产物是干净的站点,而不是整个仓库。
 #
 # 用法:
-#   bash scripts/deploy.sh                    # 部署到 hushfusion.pages.dev(生产)
+#   bash scripts/deploy.sh                    # 部署到 hibs-field.pages.dev(生产)
 #   PROJECT=xxx BRANCH=dev bash scripts/deploy.sh
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-STAGE="${TMPDIR:-/tmp}/hushfusion-site"
-PROJECT="${PROJECT:-hushfusion}"
+STAGE="${TMPDIR:-/tmp}/hibs-field-site"
+PROJECT="${PROJECT:-hibs-field}"
 BRANCH="${BRANCH:-master}"
 
 cd "$ROOT"

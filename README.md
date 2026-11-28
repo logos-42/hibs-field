@@ -1,8 +1,8 @@
-# HUSHFUSION 消音计划 · 品牌站
+# HIBS FIELD 无念场 · 品牌站
 
 **中文** | [English](README.en.md)
 
-> Controlled Fusion Through the Silence.
+> Antigravity Field Through Stillness.
 > 一个**零构建**的静态品牌站 + 一整套从同一张源图切出的素材 + 设计规范文档。
 
 ---
@@ -10,7 +10,7 @@
 ## 这是什么
 
 * `index.html` / `about.html` / `hibs.html` / `progress.html` / `docs.html` —— 五页深色展览式静态站
-* `docs.html` —— **理论:三本账**(① 控制引力场的代数系统 ② 反引力约束聚变环 ③ 魔角石墨烯场天花板);左侧栏切换,每本账有自己的地址(`#doc-moire` 等),窄屏折成横向标签条。两本新账只写「已知结论 + 已算数字 + 缺口」,来源见 `docs/CONTENT-SOURCES.md` §五
+* `docs.html` —— **理论:三本账**(① 控制引力场的代数系统 ② 反引力场约束环 ③ 魔角石墨烯场天花板);左侧栏切换,每本账有自己的地址(`#doc-moire` 等),窄屏折成横向标签条。两本新账只写「已知结论 + 已算数字 + 缺口」,来源见 `docs/CONTENT-SOURCES.md` §五
 * `assets/` —— **8 个海报切片 + 4 个图标产物**（切片带 sha256 与源图裁剪框记录；图标来自第二张源图，见下「素材的两张源图」/ `docs/ASSETS.md` §八）
 * `docs/` —— 设计简报、设计计划（可交给前端 agent 的实现规范）、内容来源表、素材清单、真浏览器截图
 * `tools/` + `scripts/` —— 确定性切图脚本与真浏览器验收脚本
@@ -51,10 +51,10 @@ bash scripts/deploy.sh
 
 ```text
 .
-├── index.html                 首页:海报原件置顶 → 序厅 → 展示栏 → 01 五个支点 → 02 当前阶段
-├── about.html                 About:为什么是聚变,为什么是「消音」+ 技术逻辑与动机
+├── index.html                 首页:序厅 → 两条公开技术方向 → FORGE → 当前阶段
+├── about.html                 About:为什么是反引力场,为什么叫无念场 + 三条公开研究方向
 ├── hibs.html                  HIBS 团队:三条回路 + 加入方式
-├── progress.html              Progress:当前阶段 + 技术栏(01 时变引力场 / 02 AI 控制)
+├── progress.html              Progress:当前阶段 + Hopf 纤维已算结果 + FORGE 实测 + 指标口径
 ├── docs.html                ★ 理论:三本账(侧边栏切换;含反引力约束装置图与魔角石墨烯七层账本)
 ├── style.css                  唯一设计系统(令牌 + 全部组件)
 ├── app.js                     交互:语言 / 标签 / 文档区切换(三本账) / 复制 / 滚动揭示 / 移动端导航 / 投递表单
@@ -99,7 +99,7 @@ bash scripts/deploy.sh
             1312 × 1199 · sha256 = aa36a2c81d441d7c550316c47b2d14cb112b3d2fdf5b22184e33211090abaf45
             → 海报/品牌切片(assets/**)，重放 python3 tools/slice_assets.py
 
-② 图标源图   <raw_root>/internal_sources/logo/logo-wave-1254.png   (raw_root = ~/Downloads/hushfusion_raw)
+② 图标源图   <raw_root>/internal_sources/logo/logo-wave-1254.png   (raw_root = ~/Downloads/hibs-field_raw)
             1254 × 1254 · 深蓝底 #042366 · sha256 = bb25bf8911fa095ae3ef06a6348525b9f91fb96724ca050e8cb0bb341dc116e5
             → 全站图标与顶栏标识(icons/**、assets/brand/mark-wave--white.png)，重放 python3 tools/make_icons.py
 ```

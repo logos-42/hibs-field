@@ -87,7 +87,7 @@ FC5 / FC10 / TM2 三条锁定定理是同一个代数事实的多个指纹——
 | 序 | id | 标题 | 来源(仓库内文件) |
 |:--|:--|:--|:--|
 | 01 | `doc-gravity-control` | 控制引力场的代数系统 | `GravityControl.lean`(GCA0–GCA7)+ `scripts/verify_gravity_control.py` |
-| 02 | `doc-antigravity` | 反引力约束稳态自维持聚变环 | `artifacts/antigravityconfinement/`(装置设计与绘图脚本)+ FC4/FC5/FC11b/TM2b 形式化条目 |
+| 02 | `doc-antigravity` | 反引力场约束稳态自维持环 | `artifacts/antigravityconfinement/`(装置设计与绘图脚本)+ FC4/FC5/FC11b/TM2b 形式化条目 |
 | 03 | `doc-moire` | 魔角石墨烯场天花板 | `MoireField.lean`(MFC1–MFC7)+ `scripts/verify_moire_field.py`(M1–M8);外部实验上限见 `manifests/raw_sources.csv` |
 
 - **深链**:每本账有自己的地址(`#doc-gravity-control` / `#doc-antigravity` / `#doc-moire`);
@@ -100,6 +100,6 @@ FC5 / FC10 / TM2 三条锁定定理是同一个代数事实的多个指纹——
 
 - **文件名**:`theory.html` → **`docs.html`**(可见文案仍是「理论 / Theory」;历史 log 条目保持原样)
 - 侧栏两段:上 = 三本账单选标签;下 = **本页目录**(按当前册带 `id` 的小节生成,页面加一节自动多一项),配 **Scroll Spy**(取顶部刚越过阅读线的那一节)
-- 其余标准件:**面包屑** · **上一本/下一本**(册末,由标签数据生成) · **Navigation Persistence**(`localStorage['hushfusion-doc']`,hash 优先)
+- 其余标准件:**面包屑** · **上一本/下一本**(册末,由标签数据生成) · **Navigation Persistence**(`localStorage['hibs-field-doc']`,hash 优先)
 - 窄屏:横向标签条 + 目录隐藏 + 上下本纵排;**修掉正文被裁的 bug**:栅格子项是 `.doc-panes`,需 `min-width:0`,窄屏列用 `minmax(0,1fr)` —— 详见 `docs/DESIGN-PLAN.md` §7.9
 - 没做的(明说):Collapsible Groups / Search / Command Palette / Version Selector / Sidebar Drawer —— 三本账的体量下是装饰

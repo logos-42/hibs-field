@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   HUSHFUSION · 真浏览器验收(零依赖)
+   HIBS FIELD · 真浏览器验收(零依赖)
    ---------------------------------------------------------------------------
    只用 Node 内置 WebSocket 驱动本机 headless Chrome(CDP),不装任何 npm 包。
    为什么不能只靠命令行抓 HTML:滚动揭示让内容初始 opacity:0,
@@ -98,7 +98,7 @@ if (!chromePath) {
   process.exit(2);
 }
 
-const profile = path.join(tmpdir(), `hushfusion-verify-${Date.now()}`);
+const profile = path.join(tmpdir(), `hibs-field-verify-${Date.now()}`);
 const child = spawn(chromePath, [
   '--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${profile}`,
   '--no-first-run', '--no-default-browser-check', '--disable-gpu',
@@ -238,7 +238,7 @@ async function evaluate(sessionId, expression) {
 }
 
 mkdirSync(SHOT_DIR, { recursive: true });
-console.log(`\nHUSHFUSION 真浏览器验收 → ${BASE}\nChrome: ${chromePath}\n`);
+console.log(`\nHIBS FIELD 真浏览器验收 → ${BASE}\nChrome: ${chromePath}\n`);
 
 for (const page of PAGES) {
   const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
@@ -509,7 +509,7 @@ for (const page of PAGES) {
     /* 记住上一次读的那一本(Navigation Persistence) */
     const docPersist = await evaluate(sessionId, `(() => {
       const shown = [...document.querySelectorAll('.doc-pane')].filter(p => !p.hasAttribute('hidden'))[0];
-      return { id: shown ? shown.getAttribute('data-doc-pane') : '', saved: localStorage.getItem('hushfusion-doc') };
+      return { id: shown ? shown.getAttribute('data-doc-pane') : '', saved: localStorage.getItem('hibs-field-doc') };
     })()`);
     check(page, '文档区:记住当前册',
       docPersist.saved === docPersist.id && !!docPersist.id, JSON.stringify(docPersist));
@@ -595,7 +595,7 @@ for (const page of PAGES) {
     const meta = document.querySelector('meta[name="theme-color"]');
     return { theme: document.documentElement.getAttribute('data-theme'),
              bg: getComputedStyle(document.body).backgroundColor,
-             stored: (function(){ try { return localStorage.getItem('hushfusion-theme'); } catch(e){ return null; } })(),
+             stored: (function(){ try { return localStorage.getItem('hibs-field-theme'); } catch(e){ return null; } })(),
              glyph: (document.querySelector('.theme-glyph') || {}).textContent,
              meta: meta ? meta.getAttribute('content') : null };
   })()`);
@@ -608,7 +608,7 @@ for (const page of PAGES) {
   const t2 = await evaluate(sessionId, `(() => ({
     theme: document.documentElement.getAttribute('data-theme'),
     bg: getComputedStyle(document.body).backgroundColor,
-    stored: (function(){ try { return localStorage.getItem('hushfusion-theme'); } catch(e){ return null; } })()
+    stored: (function(){ try { return localStorage.getItem('hibs-field-theme'); } catch(e){ return null; } })()
   }))()`);
   check(page, '切回夜模式(属性撤掉、底色复原、选择记住)',
         t2.theme === null && t2.bg === t0.bg && t2.stored === 'dark', JSON.stringify(t2));
@@ -952,7 +952,7 @@ for (const page of PAGES) {
      这条要用带 query 的 URL 打开,否则只换/去哈希属同文档导航,根本不会重新加载 —— 那样测个寂寞。 */
   await evaluate(sessionId, `document.querySelectorAll('.doc-tab')[2].click()`);
   await sleep(500);
-  const savedBefore = await evaluate(sessionId, `localStorage.getItem('hushfusion-doc')`);
+  const savedBefore = await evaluate(sessionId, `localStorage.getItem('hibs-field-doc')`);
   const reloaded = cdp.waitFor('Page.loadEventFired', sessionId);
   await cdp.send('Page.navigate', { url: `${BASE}/docs.html?remember=1` }, sessionId);
   await reloaded;

@@ -1,4 +1,4 @@
-# HUSHFUSION 素材清单与切图规范
+# HIBS FIELD 素材清单与切图规范
 
 > 完整逐文件表(裁剪框 / 尺寸 / 字节 / sha256)见 **`assets/manifest.json`** —— 那份是脚本产出的机器可校验版本,本文件讲**怎么用**。
 > 重放:`python3 tools/slice_assets.py`(确定性,同一源图 → 同一结果)
@@ -14,7 +14,7 @@ sha256    aa36a2c81d441d7c550316c47b2d14cb112b3d2fdf5b22184e33211090abaf45
 内容      上半 = 手绘品牌海报(纸底);下半 = 设计板(左文案 / 中桌面稿 / 右手机稿 + Logo 延伸)
 ```
 
-海报与设计板切片全部从它裁剪。**图标另有第二张源图**(需方 2026-09-17 提供的消音波形标识,见 §八)。
+海报与设计板切片全部从它裁剪。**图标另有第二张源图**(需方 2026-09-17 提供的波形标识,见 §八)。
 **两张源图,没有第三个来源,没有臆造图形。**
 
 ---
@@ -44,9 +44,6 @@ xxx--white.png       深色底已键出为透明的版本(白笔迹变纯白图�
 
 | 组 | 文件 | 用途 | 可直接用的场景 |
 |:--|:--|:--|:--|
-| **主视觉** | `hero/poster-full.png` 1312×497 | 整幅海报,展品式展示 | 首屏、关于页、新闻稿配图 |
-| | `hero/art-tokamak.png` 792×497 | 反应堆 + 屋顶少年(含海报角标与批注) | 序厅主素材 |
-| | `hero/art-tokamak-wide.png` 756×297 | 同上,横裁、无文字覆盖 | 宽幅插图、卡片头图 |
 | | `hero/art-boy-rooftop.png` 190×282 | 屋顶少年局部 | **仅小尺寸**(≤190px) |
 | **标志** | `brand/mark-bolt--white.png` 76×73 | 闪电/星芒(透明) | 顶栏、favicon 源、加载态 |
 | | `brand/mark-vortex--white.png` 84×85 | 环形笔触圆章(透明) | 水印、页脚标记 |
@@ -56,9 +53,7 @@ xxx--white.png       深色底已键出为透明的版本(白笔迹变纯白图�
 | | `brand/logo-corner.png` 168×52 | 苗形标 + 全大写字标(纸底) | 纸块、印刷物 |
 | ~~**字标**~~ | ~~`brand/wordmark-brush.png` 503×123~~ | **已退役**(2026-09-17 需方要求) | 序厅 `<h1>` 改文字渲染;图坐标在 `EXTRA_CROPS` |
 | | *(顶栏全大写字标不用图)* | 已改为**文字渲染**:本地字体 + `letter-spacing:.3em` | 六页顶栏 —— 原来那张只有 102×19,2× 屏上会糊 |
-| **文案件** | `brand/slogan-cn.png` 262×91 | 「消音计划 / 在寂静中,点燃星辰。」 | 纸块上的标语 |
-| | `brand/tagline-en.png` 256×48 | 「Controlled Fusion / Through the Silence.」 | 同上 |
-| | `brand/list-frc.png` 160×88 | 海报手写要点清单 | 关于页「原件」展示 |
+| | `brand/tagline-en.png` 256×48 | 「Controlled Antigravity Field / Through the Silence.」 | 同上 |
 | | `brand/signature-wave.png` 144×46 | 心跳波形签名 | 页脚、分隔符、加载动画 |
 | **纹理** | `brand/paper-texture.png` 256×44 | 纸底纹理(脚本自动选的最平整一块) | 纸块背景(可平铺) |
 | *(备用)* | `ui/desktop-hero.png` 574×230 | 桌面 hero 画面 | 公开页不再用它 —— 在 `EXTRA_CROPS` 里,`--all` 可取回 |
@@ -123,7 +118,6 @@ xxx--white.png       深色底已键出为透明的版本(白笔迹变纯白图�
 | 高 | `mark-bolt` / `mark-vortex` / `tile-vortex` | 76–95px 位图 | SVG(可换色单色路径) |
 | 高 | `app-icon` | 106×98 位图 | 1024×1024 方图 + SVG(上架/PWA 必需) |
 | 高 | `wordmark-caps` | 102×19 位图 | SVG 或 4× 位图(顶栏在高分屏会软) |
-| 中 | `slogan-cn` / `list-frc` | 262×91 / 160×88 纸底位图 | 透明底 2× 版本(纸块上目前靠纸色底对齐) |
 | 中 | `art/plasma-ring` | 295×124 位图 | ≥1000px 宽插画 |
 
 | 低 | `paper-texture` | 256×44 条状 | 512×512 可平铺纸纹 |
@@ -181,7 +175,6 @@ xxx--white.png       深色底已键出为透明的版本(白笔迹变纯白图�
 |:--|:--|:--|:--|
 | `news/news-01…03.png` | 205×66 | **公开页已不用**(条目本身也是概念稿占位文案,已删) | 若将来要发真实进展,新建条目并配 ≥800×400 的图 |
 | `art/plasma-ring.png` | 295×124,发虚 | 选一张笔触封面(或海报全幅)当区块插图 | `.split` 的图文比例 |
-| `hero/art-tokamak-wide.png` | 756×297,已在 `progress.html#tech` 使用 | 选封面再裁一版宽的 | 技术节的宽幅图 |
 | `brand/*` 小标志 | 76–106px 位图 | 顶栏标识已在 2026-09-17 换成新图标(1254px 源图,见 §八);其余小标志仍需**矢量重绘**,封面图替代不了 | — |
 
 > 替换时**保留文件名不变**(便于对照),改完把 `?v=N` 全站 +1,并跑一次
@@ -194,10 +187,10 @@ xxx--white.png       深色底已键出为透明的版本(白笔迹变纯白图�
 全站图标与顶栏标识来自**需方提供的一张图**,不是从海报里裁的:
 
 ```text
-文件      <raw_root>/internal_sources/logo/logo-wave-1254.png      (raw_root = ~/Downloads/hushfusion_raw)
+文件      <raw_root>/internal_sources/logo/logo-wave-1254.png      (raw_root = ~/Downloads/hibs-field_raw)
 尺寸      1254 × 1254 · 底色 #042366
 sha256    bb25bf8911fa095ae3ef06a6348525b9f91fb96724ca050e8cb0bb341dc116e5
-内容      白线波形 + 一条中线(消音波形);无文字
+内容      白线波形 + 一条中线(波形);无文字
 ```
 
 重放:`python3 tools/make_icons.py`(确定性:同一源图 → 同一结果;`--all` 连 192/512 备用尺寸一起切)

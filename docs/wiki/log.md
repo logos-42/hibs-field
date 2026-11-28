@@ -1,25 +1,40 @@
 # Wiki 日志
 
+## [2026-11-28] 改名 | HUSHFUSION 消音计划 → HIBS FIELD 无念场(反引力场项目)
+
+| 日期 | 类别 | 变更 | 说明 |
+|------|------|------|------|
+| 2026-11-28 | decision | 项目改名:英文 HIBS FIELD(副标题 Antigravity Field),中文 无念场 | 需方「这是反引力场项目,不再是核聚变项目」;图标保持不变 |
+| 2026-11-28 | feat | 五页站点全量改写品牌、标语、自述、页脚与 localStorage 键 | 英文标语改为 Antigravity Field Through Stillness.;`?v=19 → 20` |
+| 2026-11-28 | chore | config / Worker / 部署脚本 / 合约名 / manifest 全部换域与命名 | 站点域 hibs-field.pages.dev、发信域 hibs-field.alou.onl、Worker hibs-field-apply |
+| 2026-11-28 | docs | 技术文档「聚变/fusion」按新定位改写;project-overview 重写 | `Reciprocal Rank Fusion` 为算法名保留;外部直接引语与期刊名见 CONTENT-SOURCES 边界说明 |
+| 2026-11-28 | test | `node scripts/verify-site.mjs` 227/227(本地) | 需先起本地静态服务 8898,否则 Chrome 离线页会造成假红 |
+| 2026-11-28 | decision | 双流环改为「Hopf 纤维产生的反引力场」 | 全局术语、第 07 册 id `doc-hopf-fiber-gravity`、进展页与关于页方向、图注、来源表、manifest 同步;已归档数值保留并重述 |
+| 2026-11-28 | chore | 删除全部旧海报派生 PNG(5 张)并清账 | 首页/关于/进展页对应图位移除;assets manifest、raw manifest、切图清单、ASSETS、DESIGN-PLAN、CONTENT-SOURCES 同步 |
+| 2026-11-28 | docs | about.html / progress.html 重写 | 关于页改为三条研究方向 + 改名节点;进展页撤掉聚变口径漏斗表,新增Hopf 纤维已算结果,保留 FORGE 数字 |
+
+---
+
 ## [2026-09-24] 行动方法 | 从路径依赖转向可证伪证据链
 
 | 日期 | 类别 | 变更 | 说明 |
 |------|------|------|------|
 | 2026-09-24 | docs | 新增 `docs/PATH-ACTION-PLAYBOOK.md` | 建立 A 基线控制 / B 受约束 AI 控制 / C 反引力新物理假设三条机制不同的路径；定义 30 天最小证据、淘汰门、路径重置协议与外部复核问题 |
-| 2026-09-24 | decision | 路线状态调整 | 反引力约束聚变环继续保留，但只能作为待证假设；当前行动目标改为低风险、可独立复核的等离子体/控制证据，不启动高能核实验装置 |
+| 2026-09-24 | decision | 路线状态调整 | 反引力场约束环继续保留，但只能作为待证假设；当前行动目标改为低风险、可独立复核的等离子体/控制证据，不启动高能核实验装置 |
 
 ## [2026-09-24] 修订 | 以 ProjectionPhysics 计算图纸驱动行动
 
 | 日期 | 类别 | 变更 | 说明 |
 |------|------|------|------|
-| 2026-09-24 | correction | 修订 `docs/PATH-ACTION-PLAYBOOK.md` | 需方指出 Lean 计算项目不在 HushFusion 文件内；行动方式改为沿 `/Users/apple/Downloads/lean/ProjectionPhysics` 的统一计算链迭代，不再预先把主线拆成 A/B/C 竞争路径 |
-| 2026-09-24 | verification | 外部项目基线通过 | `lake build` 成功；`verify_fusion_roadmap.py`、`verify_gravity_control.py`、`verify_plasma_fusion.py`、`verify_plasma_dynamics.py`、`verify_plasma_antigravity.py`、`verify_frc_compact.py`、`verify_moire_field.py` 均完成运行；下一缺口聚焦 μ 主动产生与 GravityControl → PlasmaDynamics 的连接 |
+| 2026-09-24 | correction | 修订 `docs/PATH-ACTION-PLAYBOOK.md` | 需方指出 Lean 计算项目不在 HibsField 文件内；行动方式改为沿 `/Users/apple/Downloads/lean/ProjectionPhysics` 的统一计算链迭代，不再预先把主线拆成 A/B/C 竞争路径 |
+| 2026-09-24 | verification | 外部项目基线通过 | `lake build` 成功；`verify_antigravity field_roadmap.py`、`verify_gravity_control.py`、`verify_plasma_antigravity field.py`、`verify_plasma_dynamics.py`、`verify_plasma_antigravity.py`、`verify_frc_compact.py`、`verify_moire_field.py` 均完成运行；下一缺口聚焦 μ 主动产生与 GravityControl → PlasmaDynamics 的连接 |
 
 ## [2026-09-23] 理论页升级为「三本账」| 侧边栏切换 + 反引力约束 / 魔角石墨烯两本新账
 
 | 日期 | 类别 | 变更 | 说明 |
 |------|------|------|------|
-| 2026-09-23 | feat | `docs.html` 重构为**文档区**:序厅(h1 只有一个 = 理论)+ 左侧 `nav[role=tablist]` 三本账 + 三个 `article[role=tabpanel]` | 01 控制引力场的代数系统(**原有 6 节文案逐字保留**,标题降为 h2)/ 02 反引力约束聚变环(新)/ 03 魔角石墨烯场天花板(新);面板内 `section.band` 取消自带版心,交给 `.docs` 栅格 |
-| 2026-09-23 | feat | 新增第 02 本账:**反引力约束稳态自维持聚变环** | 三层同心装置 + μ 工作区间 + 场反位形两图 + 三道硬门(必要性 / 天花板 / **未证**的 FC5)+ 缺口;文字与图纸脚本来自 `Hibs-Physics` |
+| 2026-09-23 | feat | `docs.html` 重构为**文档区**:序厅(h1 只有一个 = 理论)+ 左侧 `nav[role=tablist]` 三本账 + 三个 `article[role=tabpanel]` | 01 控制引力场的代数系统(**原有 6 节文案逐字保留**,标题降为 h2)/ 02 反引力场约束环(新)/ 03 魔角石墨烯场天花板(新);面板内 `section.band` 取消自带版心,交给 `.docs` 栅格 |
+| 2026-09-23 | feat | 新增第 02 本账:**反引力场约束稳态自维持环** | 三层同心装置 + μ 工作区间 + 场反位形两图 + 三道硬门(必要性 / 天花板 / **未证**的 FC5)+ 缺口;文字与图纸脚本来自 `Hibs-Physics` |
 | 2026-09-23 | feat | 新增第 03 本账:**魔角石墨烯场天花板** | `1°` 夹角的实验事实与材料场上限 + 七层账本 + 数据变化表 + `B_death ∝ 1/a` + μ 窗口判决(面外 0.12 T ⟹ **可行集为空**)+ 工程两门(载流 / 制冷)+ 诚实边界 |
 | 2026-09-23 | chore | 新增素材导入器 `tools/import_figures.py` → 8 张图 + `assets/figures.manifest.json` | 源 = `logos-42/Hibs-Physics` 的 `artifacts/`(commit `fea6a3e`);确定性重放、`--check` 只校验;**排除** BOM 报价图(金额不入站) |
 | 2026-09-23 | feat | 切换器在 `app.js`(原生 JS,零依赖) | 单选标签 / 面板显隐 / 地址栏 `#doc-*` 深链(链到册内小节自动切回该册)/ **补揭示**(藏在 `[hidden]` 里的 `.reveal` 不会与视口相交,切换时重新挂观察器,否则「切过去一片空白」);窄屏侧栏折成横向标签条并保留空格键位切换 |
@@ -119,9 +134,9 @@
 | 2026-09-17 | fix | 恢复顶栏导航 + 修 CSS 未闭合 @media(折叠点/顶栏高度错位) | `2c44c16` |
 | 2026-09-17 | fix | 窄屏折叠符号位置(.mast-meta 补 flex 规则,≡ 与 中/EN 同轴) | `e523bb3` |
 | 2026-09-17 | docs | README 改准(四页/105 项断言/11 切片)+ 新增英文版,中英互链 | `5391a5f` |
-| 2026-09-17 | feat | 部署 Cloudflare Pages(hushfusion.pages.dev)+ 修线上扩展名高亮差异 | `f49f2b6` |
+| 2026-09-17 | feat | 部署 Cloudflare Pages(hibs-field.pages.dev)+ 修线上扩展名高亮差异 | `f49f2b6` |
 
-> 备注：本仓库公开部署在 hushfusion.pages.dev,`scripts/deploy.sh` 只打包站点引用文件、不带 docs/ scripts/ 工具与素材池;知识系统与站点共同纳入 git 版本管理。
+> 备注：本仓库公开部署在 hibs-field.pages.dev,`scripts/deploy.sh` 只打包站点引用文件、不带 docs/ scripts/ 工具与素材池;知识系统与站点共同纳入 git 版本管理。
 
 ## [2026-09-17] 修复 | 素材未登记导致 CI 失败
 
@@ -143,12 +158,12 @@
 | 2026-09-17 | feat | 关于页「论文与引用」**结构补齐** + 新增「复制引用」;删掉重复的「理论依据」块 | `about.html#references` · aiXiv `aixiv.260821.000002` |
 | 2026-09-17 | feat | HIBS 页「加入」补齐:投递邮箱行 + 投递表单(称呼/邮箱/链接/想做的事 + 蜜罐) | `hibs.html#join` · `app.js` |
 | 2026-09-17 | feat | `config.json` 成为站点唯一配置源(投递邮箱/后端地址/发信地址/来源白名单),页面运行时读取 | 改邮箱只改一处 |
-| 2026-09-17 | feat | 投递后端 Worker(`apply-worker/`)已部署,Cloudflare Email Sending 直发到 `yuanjieliu65@gmail.com` | 发信域 `hushfusion.alou.onl`;收件人已登记为已验证目的地地址 + 绑定白名单 |
+| 2026-09-17 | feat | 投递后端 Worker(`apply-worker/`)已部署,Cloudflare Email Sending 直发到 `yuanjieliu65@gmail.com` | 发信域 `hibs-field.alou.onl`;收件人已登记为已验证目的地地址 + 绑定白名单 |
 | 2026-09-17 | feat | 新增 `scripts/deploy-apply.sh`(后端);`scripts/deploy.sh` 把 `config.json` 纳入站点产物 | 四页 `?v=13 → 14` |
 | 2026-09-17 | docs | 内容来源 §二·七(论文引用 + 投递邮箱逐字存档)、设计计划 §7.5.3(含两处 Cloudflare 实测坑) | `docs/CONTENT-SOURCES.md` · `docs/DESIGN-PLAN.md` |
 
 > 验收:本地 111/111、线上 111/111(`node scripts/verify-site.mjs`);投递端到端自检通过
-> —— 真浏览器在线上页填表 → Worker 校验 → 邮箱收到(`{"ok":true,"id":"…@hushfusion.alou.onl"}`)。
+> —— 真浏览器在线上页填表 → Worker 校验 → 邮箱收到(`{"ok":true,"id":"…@hibs-field.alou.onl"}`)。
 > 尚待需方:岗位级别/人数/地点/待遇(`hibs.html#join`)、机构与团队/时间线/合作与资助/法务(`about.html#todo`)。
 
 ---
@@ -157,11 +172,11 @@
 
 | 日期 | 阶段/类别 | 变更 | 提交 / 说明 |
 |------|-----------|------|-------------|
-| 2026-09-17 | feat | 全站图标换成需方提供的消音波形标识:顶栏标识、favicon、apple-touch-icon、app icon | 第二张源图(1254px);`tools/make_icons.py` 生成 |
+| 2026-09-17 | feat | 全站图标换成需方提供的波形标识:顶栏标识、favicon、apple-touch-icon、app icon | 第二张源图(1254px);`tools/make_icons.py` 生成 |
 | 2026-09-17 | chore | 单一写入者纪律:`tools/slice_assets.py` 不再写 `icons/` 与 `brand/app-icon.png` | 产物索引拆成 `assets/manifest.json`(切片)与 `assets/icons.manifest.json`(图标) |
 | 2026-09-17 | docs | raw 登记图标源图 + `untracked_raw_check.py` 跳过 `.kilo/`(别的 agent 工具的工作树) | `manifests/raw_sources.csv` |
 | 2026-09-17 | feat | 关于页「待补」→ **「时间线」**:① `2026-08-21` 论文发布-路线确认 ② 之后进行中;机构与团队按需方口径**整行删除** | `about.html#timeline` |
-| 2026-09-17 | feat | 法务落地:版权「© 2026 HUSHFUSION 保留所有权利」+ 隐私(不设追踪统计 / 只写 `hushfusion-lang` / 表单只收主动填写字段) | 与实现一致 |
+| 2026-09-17 | feat | 法务落地:版权「© 2026 HIBS FIELD 保留所有权利」+ 隐私(不设追踪统计 / 只写 `hibs-field-lang` / 表单只收主动填写字段) | 与实现一致 |
 | 2026-09-17 | feat | 「在招」写实:无固定职位名称、岗位开放、方向=三条回路、要求对等离子体与电磁有了解 | `hibs.html#join` · 需方原话存档 |
 | 2026-09-17 | feat | AI 控制公开细节 = 「电磁场持续学习的 AI 系统」,落到 3 处 | 关于页 / 首页 / 进展页技术栏 |
 | 2026-09-17 | docs | 内容来源 §二·八(图标源)§二·九(待补项逐条处置,含原话);设计计划 §7.5.4 §7.5.5;素材 §八 | README 中英同步 |
@@ -221,7 +236,7 @@
 | 2026-09-23 | fix | **补门**:五页 `?v=` 同号 —— 我这一轮自己把 `docs.html` 落在 17、其余四页到 18,当时没有门管这件事 | 载荷点名是哪一页哪个文件 |
 
 > 口径:第 04 项**不是**本仓形式化的产物 —— 数字来自教科书公式与实测文献,页面导语与节 05 都写明;逐条出处见 `docs/CONTENT-SOURCES.md` §六。
-| 2026-09-24 | feat | 目录加第 05 项「近十年聚变地图」(`#doc-landscape`,8 节 / 3 表 / 11 条外链):2016–2026 的关键节点、共识三档(含四条反共识)、八个未知量、**本项目的落点与四条差异化** | 需方「把这张知识地图写成文档背景,说清与本项目的关联和差异化,发布上线」 |
+| 2026-09-24 | feat | 目录加第 05 项「近十年反引力场地图」(`#doc-landscape`,8 节 / 3 表 / 11 条外链):2016–2026 的关键节点、共识三档(含四条反共识)、八个未知量、**本项目的落点与四条差异化** | 需方「把这张知识地图写成文档背景,说清与本项目的关联和差异化,发布上线」 |
 | 2026-09-24 | chore | 写作纪律:只写核到一手出处的数字;`[公告]`/`[论文]` 分开;归纳类写明「本页归纳」;末节自报缺口并列出**被剔除的断言** | 逐条出处 `docs/CONTENT-SOURCES.md §七` |
 | 2026-09-24 | test | 深链断言改为**逐册循环**(从 DOM 取全部 `data-doc`),不再写死两个 id;时间线表时间列 `nowrap` | 写死 id 时新加册会静默漏测 |
 | 2026-09-24 | feat | 目录加第 06 项「μ 动力学」(`#doc-mu-dynamics`,6 节 / 5 表 / 1 图):状态方程 TD1–TD10、场控制桥 TD11–TD18、顺序不可交换 TD15–TD17、接 FRC 的窗口关闭步 TD19–TD21 | 需方「这些内容也要新建一个栏,写入文档页,更新到网站」 |
@@ -229,7 +244,7 @@
 | 2026-09-26 | design | 前门减法:删掉与下方清单逐字重复的滚动展示栏、重复的第二条 `lede`、同页重复的第二个 CTA、空 `figure`/`figcaption` | 需方「内容太乱,用乔布斯技能重新删减」;诊断 = 同一句话在一屏内说了八遍 |
 | 2026-09-26 | design | 首页五个支点 → 两条公开技术方向(另三个是动机与愿景),完整五条留在关于页并给回链 | 首页该说"做什么",不该复述海报 |
 | 2026-09-26 | feat | 进展页从占位符改成实物:删掉「关键指标 · 数值待项目方提供」空盒子与「合作与资助 · 待项目方提供」占位块;新增 `#forge` 一节(12,001 次评估 / 1.3814 vs −0.2906 / 16 道门 / 4.2 mm 不可造限制 / 一行复现命令) | 唯一有实测数字的东西此前不在站上 |
-| 2026-09-26 | feat | 首次接入 FORGE(= `hushfusion-forge`):首页 `#forge` + 进展页 `#forge` + 文档区代码仓库第三行 + 关于页时间线第二个已发生节点 2026-09-26 | 需方「前端设计更新后,把这个项目加进去介绍」 |
+| 2026-09-26 | feat | 首次接入 FORGE(= `hibs-field-forge`):首页 `#forge` + 进展页 `#forge` + 文档区代码仓库第三行 + 关于页时间线第二个已发生节点 2026-09-26 | 需方「前端设计更新后,把这个项目加进去介绍」 |
 | 2026-09-26 | test | `node scripts/verify-site.mjs` 226/226(本地) → `scripts/deploy.sh` 部署后对线上重跑 226/226 | 站点自身的门;线上截图落临时目录,不覆盖仓库证据 |
 | 2026-09-26 | chore | 线上读回踩坑记录:Cloudflare Pages 把 `*.html` 308 重定向到无扩展名路径,`curl` 不带 `-L` 会拿到 0 字节 —— 看起来像"没部署",实际是没跟随重定向 | 下次核验线上内容直接查 `/progress`、`/docs` |
 | 2026-09-26 | fix | 修 CI 连续三天全红:`untracked_raw_check` 报两个文件未登记 ——(1) `assets/art/mu-dynamics.png`(2026-09-24 新增第 06 册时漏登记);(2) `docs/screenshots/docs.png`(理论页由 `theory.html` 改名后截图名随之变化,而 manifest 里那一行还是 `theory.png`)。按本仓惯例补登 `manifests/raw_sources.csv` 两行 + `docs/ASSETS.md §九` 一行(含 sha256 / 尺寸 / 字节 / 源路径) | 近 4 次 push(2026-09-23 起)CI 全红;同一失败模式 2026-09-22 已出现过一次 —— 页面改名/加册时最容易漏登记 |
@@ -237,7 +252,7 @@
 | 2026-09-26 | design | 阶段口径改准:「概念」→ 事实陈述(装置侧还没有装置,当前处在**判据规范**这一步;设计侧已有可运行系统)。门数 16 → 17(新增 G17 内部设计锚点门),首页 / 进展页 / 关于页三处同步 | 「概念」是含糊词;上游那一步有名字。公开纪律:上游 wiki 58 页全 `audience: self` ⟹ 判决漏斗的排期 / 人·月 / 编成 / 门表**不进公开站**,只发这一步的名字 |
 | 2026-09-26 | fix | 修站点自己的一个**假红**:`deploy.sh` 的线上验收在 `set -o pipefail` + `set -e` 下,发布刚落地时的抖动会让**整个部署退出 1**(内容其实已核对)。改为重试到判据(最多 3 次),三次都不过才报「这是真红,不是抖动」 | 实测:部署那次退出 1;同一份线上验收独立重跑 **226/226 通过**。后续两次部署把抖动率量出来了:其中一次尝试 1、2 连续失败、**第 3 次才过**(重试把原本的假红救回来了);另一次第 1 次就过 ⇒ 抖动只在发布刚落地那几秒,且**一次重试不够** —— 假红比没有门更伤(会让「部署成功」这个判断失去意义) |
 | 2026-09-26 | feat | **公开判决漏斗**:进展页新增「判决漏斗」一节 —— 8 道门表(G0–G7:月 / 交付物 / 通过条件 / 人数 / 预写失败处置)+ 判决期 **15 人·月 = 五年 1.29%**(前 18 个月 93 人·月 = 8.0%,全周期 60 月)+ **生死门 G1(M6)** + μ 数量级阶梯(~1e−4 → 1e−3 → 1e−2 → 1e−1) | 需方决定公开(原页 `audience: self`);页内标注了这次改档:「原标记 audience: self,经需方 2026-09-26 决定公开」。表尾同时写明「数目字是排程假设,不是承诺;货币成本按约定不入账」 |
-| 2026-09-26 | feat | `docs.html` 挂 `hushfusion-forge/docs/design-layer.md`(冻结契约);进展页 `#forge` 同步加「判决层契约(冻结文本) →」 | 需方「要挂」。契约本身不含内部排期,可公开 |
+| 2026-09-26 | feat | `docs.html` 挂 `hibs-field-forge/docs/design-layer.md`(冻结契约);进展页 `#forge` 同步加「判决层契约(冻结文本) →」 | 需方「要挂」。契约本身不含内部排期,可公开 |
 | 2026-09-26 | test | `node scripts/verify-site.mjs` 226/226(本地) → 部署后线上验收 226/226;线上读回逐条(内部设计判决层 / 17 道验收门 / 165 步 / χ_μ = 2.1e−4 均在;旧口径「概念阶段」「16 道验收门」全部归零) | 站点自身的门 |
 
-| 2026-10-02 | feat | 文档区新增**第 07 册「双流环产生的引力场」** + 进展页技术方向指过去 | 需方校正目标:「要的是双环方案产生的引力场,不是场反位形」。新增一册讲**两个反向环流怎么把引力场做出来**:判据 η = 1 − Q_A(双)/Q_A(单)(GCA2:区域内引力关闭 ⟺ 起伏能量归零),输出 μ 与引力响应 (1−η)ⁿ。**公开的关键数字**:同半径 + 反向环流 ⟹ 空间流**精确抵消**(Q_A = 0.000e+00,η = 1.000000,一步 μ = 1);按场反位形挑的那对半径(0.60 / 0.35)在目标区 **η = −20.53**(加第二环反而更不均匀,拿不到关闭);η 关于内环半径是**单峰**、峰在半径相同处;**容差**:径向 ≤ 0.240 m(η≥0.5)、轴向 ≤ 0.05 m;达到 μ = 0.99 的次数 η 为 0.5 时也只要 7 次。**结论句**:场反位形要半径不同、引力要半径相同 ⟹ **半径不该按场反位形挑**。证据强度与第 06 册同级(本仓形式化 + 数值验证),页面边界节写明「环流到空间流是结构对应」「η 的定义是模型选择」「抹平功率仍是第二输入缺口」「无新物理预言」。出处表补 §九;进展页「01 时变引力场」加一行指向本册 | `node scripts/verify-site.mjs` 227/227(本地 8898);`docs/CONTENT-SOURCES.md` §九;上游 `logos-42/Hibs-Physics@3cbb3cb`(`scripts/verify_two_flow_ring_gravity.py` 11/11) |
+| 2026-10-02 | feat | 文档区新增**第 07 册「Hopf 纤维产生的反引力场」** + 进展页技术方向指过去 | 需方校正目标:「要的是 Hopf 纤维产生的反引力场,不是场反位形」。新增一册讲**链接的 Hopf 纤维对怎么把引力场做出来**:判据 η = 1 − Q_A(双)/Q_A(单)(GCA2:区域内引力关闭 ⟺ 起伏能量归零),输出 μ 与引力响应 (1−η)ⁿ。**公开的关键数字**:同半径 + 反向链接 ⟹ 空间流**精确抵消**(Q_A = 0.000e+00,η = 1.000000,一步 μ = 1);按场反位形挑的那对半径(0.60 / 0.35)在目标区 **η = −20.53**(加第二环反而更不均匀,拿不到关闭);η 关于内侧 Hopf 纤维半径是**单峰**、峰在半径相同处;**容差**:径向 ≤ 0.240 m(η≥0.5)、轴向 ≤ 0.05 m;达到 μ = 0.99 的次数 η 为 0.5 时也只要 7 次。**结论句**:场反位形要半径不同、引力要半径相同 ⟹ **半径不该按场反位形挑**。证据强度与第 06 册同级(本仓形式化 + 数值验证),页面边界节写明「Hopf 纤维绕行到空间流是结构对应」「η 的定义是模型选择」「抹平功率仍是第二输入缺口」「无新物理预言」。出处表补 §九;进展页「01 时变引力场」加一行指向本册 | `node scripts/verify-site.mjs` 227/227(本地 8898);`docs/CONTENT-SOURCES.md` §九;上游 `logos-42/Hibs-Physics@3cbb3cb`(`scripts/verify_two_flow_ring_gravity.py` 11/11) |

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-HUSHFUSION 素材切图脚本(可复现)
+HIBS FIELD 素材切图脚本(可复现)
 --------------------------------
 唯一源图: ~/.hermes/images/clip_20260917_101147_1.png  (1312 x 1199)
 本脚本只做「裁剪 + 去底 + 缩放 + 记录 sha256」,不生成任何臆造的图形。
@@ -33,14 +33,9 @@ PAPER = (245, 241, 234)  # 海报纸色,用于去底
 # ---------------------------------------------------------------------------
 CROPS: list[tuple[str, tuple[int, int, int, int], str]] = [
     # ---- 主视觉 ------------------------------------------------------------
-    ("hero/poster-full.png",        (0, 0, 1312, 497),      "整幅手绘海报(品牌主视觉,含字)"),
-    ("hero/art-tokamak.png",        (520, 0, 1312, 497),    "海报右侧纯画面(反应堆+屋顶少年,含海报角标与批注)"),
-    ("hero/art-tokamak-wide.png",   (556, 200, 1312, 497),  "海报右侧横裁(避开角标与批注,宽幅插图用)"),
     ("art/plasma-ring.png",         (690, 868, 985, 992),   "桌面稿内的 FRC 等离子环插画"),
 
     # ---- 品牌 --------------------------------------------------------------
-    ("brand/slogan-cn.png",         (96, 214, 358, 305),    "中文标语 消音计划 / 在寂静中,点燃星辰。"),
-    ("brand/list-frc.png",          (36, 331, 196, 419),    "要点清单 FRC·AI Control·…"),
     ("brand/mark-bolt.png",         (1063, 989, 1139, 1062), "闪电/星芒标志(白)"),
     ("brand/tile-vortex.png",       (1053, 1077, 1148, 1171), "圆章方块版(深色圆角砖)"),
 
@@ -56,7 +51,7 @@ EXTRA_CROPS: list[tuple[str, tuple[int, int, int, int], str]] = [
     ("hero/art-boy-rooftop.png",    (470, 215, 660, 497),   "屋顶少年局部(190px,只能小尺寸用)"),
     ("brand/logo-corner.png",       (1140, 4, 1308, 56),    "海报右上角水平锁定(苗形标+字)"),
     ("brand/mark-seedling.png",     (1146, 5, 1206, 54),    "苗形圆章(蓝)"),
-    ("brand/tagline-en.png",        (0, 0, 256, 48),        "英文角标 Controlled Fusion / Through the Silence."),
+    ("brand/tagline-en.png",        (0, 0, 256, 48),        "英文角标 Antigravity Field / Through Stillness."),
     ("brand/signature-wave.png",    (28, 436, 172, 482),    "心跳波形签名"),
     ("brand/mark-vortex.png",       (1174, 983, 1258, 1068), "环形笔触圆章"),
     ("ui/mobile-hero.png",          (1070, 743, 1296, 808), "手机稿 Hero 画面"),
@@ -70,7 +65,7 @@ EXTRA_CROPS: list[tuple[str, tuple[int, int, int, int], str]] = [
     ("news/news-03.png",            (792, 1055, 997, 1121), "进展卡 3:团队招募"),
 
     # ---- 已从页面撤下的手写体字标(改用文字渲染,见 docs/DESIGN-PLAN.md) ----
-    ("brand/wordmark-brush.png",    (22, 92, 525, 215),     "手写体主标 HushFusion(纸底)"),
+    ("brand/wordmark-brush.png",    (22, 92, 525, 215),     "手写体主标 HibsField(纸底)"),
 ]
 
 # 只产出「键出为透明」的白色版、不保留原图的项
@@ -83,7 +78,7 @@ DARK_ALPHA_CROPS = {
 }
 
 # 图标(favicon / apple-touch-icon / 顶栏标识 / app icon)自 2026-09-17 起由
-# tools/make_icons.py 从**另一张源图**(需方提供的消音波形图标)生成 ——
+# tools/make_icons.py 从**另一张源图**(需方提供的波形图标)生成 ——
 # 本脚本不再写 icons/,也不再切 brand/app-icon.png,免得两个脚本互相盖。
 # 产物索引在 assets/icons.manifest.json。
 

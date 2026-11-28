@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "manifests" / "raw_sources.csv"
 LOCK_FILE = ROOT / "manifests" / "raw_index.json"
 REPORT_FILE = ROOT / "manifests" / "intake_report.md"
-DEFAULT_RAW_ROOT = (ROOT.parent / "hushfusion_raw").resolve()
+DEFAULT_RAW_ROOT = (ROOT.parent / "hibs-field_raw").resolve()
 EXPECTED_COLUMNS = [
     "source_id",
     "company",

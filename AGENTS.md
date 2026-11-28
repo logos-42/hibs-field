@@ -1,4 +1,4 @@
-# HUSHFUSION 消音计划 智能体规则
+# HIBS FIELD 无念场 智能体规则
 
 这仓库默认走 `wiki-first`，不是 `chat-first`。
 

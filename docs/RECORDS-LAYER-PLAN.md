@@ -95,7 +95,7 @@
 
 ```bash
 # 1) 拿文件与哈希
-curl -O https://hushfusion.pages.dev/docs/records/paper-260821-000002.pdf
+curl -O https://hibs-field.pages.dev/docs/records/paper-260821-000002.pdf
 python3 -c "import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest())" paper-260821-000002.pdf
 # 2) 与 records.json 里的 sha256 比对 —— 一致即"你手上的文件就是我发布的文件"
 # 3) 若该记录已有 anchor.txHash:到区块浏览器查那笔交易,事件里带同一个 contentHash

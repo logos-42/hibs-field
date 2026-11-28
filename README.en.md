@@ -1,8 +1,8 @@
-# HUSHFUSION · Brand Site
+# HIBS FIELD · Brand Site
 
 [中文](README.md) | **English**
 
-> Controlled Fusion Through the Silence.
+> Antigravity Field Through Stillness.
 > A **zero-build** static brand site + a full set of assets cut from one single source image + the design spec documents.
 
 ---
@@ -10,7 +10,7 @@
 ## What this is
 
 * `index.html` / `about.html` / `hibs.html` / `progress.html` / `docs.html` — a five-page, dark, exhibition-style static site
-* `docs.html` — **Theory: three ledgers** (① an algebraic system for controlling gravity ② an anti-gravity confinement fusion ring ③ the magic-angle graphene field ceiling); sidebar switching, each ledger has its own URL (`#doc-moire` …), a horizontal tab strip on narrow screens. The two new ledgers state only known results, computed numbers and open gaps — sources in `docs/CONTENT-SOURCES.md` §5
+* `docs.html` — **Theory: three ledgers** (① an algebraic system for controlling gravity ② an antigravity-field confinement ring ③ the magic-angle graphene field ceiling); sidebar switching, each ledger has its own URL (`#doc-moire` …), a horizontal tab strip on narrow screens. The two new ledgers state only known results, computed numbers and open gaps — sources in `docs/CONTENT-SOURCES.md` §5
 * `assets/` — **8 poster slices + 4 icon products** (slices carry sha256 and their source crop boxes; the icons come from a second source image, see "The two source images" below / `docs/ASSETS.md` §8)
 * `docs/` — design brief, design plan (an implementation spec you can hand to a front-end agent), content-source table, asset inventory, real-browser screenshots
 * `tools/` + `scripts/` — the deterministic slicer and the real-browser verification script
@@ -54,10 +54,10 @@ bash scripts/deploy.sh
 
 ```text
 .
-├── index.html                 Home: poster first → intro → marquee → 01 five pillars → 02 current stage
-├── about.html                 About: why fusion, why "hush" + the technical logic and the motive
+├── index.html                 Home: intro → two public technical directions → FORGE → current stage
+├── about.html                 About: why an antigravity field, why "No-Thought Field" + three public directions
 ├── hibs.html                  HIBS Team: three tracks + how to join
-├── progress.html              Progress: current stage + technology (01 time-varying gravity / 02 AI control)
+├── progress.html              Progress: current stage + Hopf-fiber results + FORGE measurements + metrics
 ├── docs.html                ★ Theory: three ledgers (sidebar switching; the confinement device figures + the graphene seven-layer ledger)
 ├── style.css                  the single design system (tokens + every component)
 ├── app.js                     language switch / tabs / docs-area switcher (three ledgers) / copy / scroll reveal / mobile nav
@@ -102,7 +102,7 @@ bash scripts/deploy.sh
            1312 × 1199 · sha256 = aa36a2c81d441d7c550316c47b2d14cb112b3d2fdf5b22184e33211090abaf45
            → poster / brand slices (assets/**); replay with python3 tools/slice_assets.py
 
-② Icons    <raw_root>/internal_sources/logo/logo-wave-1254.png   (raw_root = ~/Downloads/hushfusion_raw)
+② Icons    <raw_root>/internal_sources/logo/logo-wave-1254.png   (raw_root = ~/Downloads/hibs-field_raw)
            1254 × 1254 · navy #042366 · sha256 = bb25bf8911fa095ae3ef06a6348525b9f91fb96724ca050e8cb0bb341dc116e5
            → every icon and the masthead mark (icons/**, assets/brand/mark-wave--white.png); replay with python3 tools/make_icons.py
 ```

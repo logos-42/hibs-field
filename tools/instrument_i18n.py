@@ -20,14 +20,14 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 EN: dict[str, dict[str, list[str]]] = {
     "index.html": {
         "lede": [
-            "HUSHFUSION is a frontier research project on controlled fusion, combining "
+            "HIBS FIELD is a frontier research project on the antigravity field, combining "
             "<strong>AI control</strong> with <strong>noise suppression</strong>. We believe real "
             "energy freedom comes from mastering chaos and pursuing quiet.",
         ],
-        "section-title": ["Making fusion quieter", "Latest progress", "The poster",
+        "section-title": ["Making the antigravity field quiet", "Latest progress", "The poster",
                           "Interface mockups"],
         "section-lede": [
-            "The hard part of fusion is not ignition — it is <strong>holding the chaos still</strong>. "
+            "The hard part of an antigravity field is not confinement — it is <strong>holding the chaos still</strong>. "
             "The plasma wobbles every millisecond; we put AI control and noise suppression into one "
             "loop so the confinement learns to be quiet.",
             "The whole visual system starts from this one sheet of paper: hand-drawn strokes, a paper "
@@ -38,9 +38,9 @@ EN: dict[str, dict[str, list[str]]] = {
         ],
     },
     "about.html": {
-        "display": ["Why fusion,<br>and why “hush”"],
+        "display": ["Why an antigravity field,<br>and why “No-Thought Field”"],
         "lede": [
-            "HUSHFUSION is a frontier research project on controlled fusion, combining "
+            "HIBS FIELD is a frontier research project on the antigravity field, combining "
             "<strong>AI control</strong> with <strong>noise suppression</strong>. We believe real "
             "energy freedom comes from mastering chaos and pursuing quiet.",
         ],
@@ -58,7 +58,7 @@ EN: dict[str, dict[str, list[str]]] = {
     "technology.html": {
         "display": ["Suppress noise, then control,<br>and only then ignite"],
         "lede": [
-            "The most expensive thing in a fusion device is not the magnets — it is "
+            "The most expensive thing in a antigravity field device is not the magnets — it is "
             "<strong>information</strong>: how much of the diagnostic signal is real instability and "
             "how much is noise. Fail to tell them apart and you cannot control anything.",
         ],
@@ -92,7 +92,7 @@ EN: dict[str, dict[str, list[str]]] = {
     "team.html": {
         "display": ["Team"],
         "lede": [
-            "Fusion projects never lack grand narratives; what they lack is people who can "
+            "Antigravity-field projects never lack grand narratives; what they lack is people who can "
             "<strong>line diagnostic signals up with the controller</strong>. We are organised by "
             "control loop, not by department.",
         ],
@@ -107,7 +107,7 @@ EN: dict[str, dict[str, list[str]]] = {
         "section-title": ["Open tracks", "How to apply"],
         "section-lede": [
             "The tracks come from the project announcement “Team recruitment: join the future of "
-            "fusion”. Levels and head-count are still open.",
+            "antigravity field”. Levels and head-count are still open.",
             "Four steps, no written test — real problems instead of exam questions.",
         ],
     },

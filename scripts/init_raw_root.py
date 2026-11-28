@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_RAW_ROOT = (ROOT.parent / "hushfusion_raw").resolve()
+DEFAULT_RAW_ROOT = (ROOT.parent / "hibs-field_raw").resolve()
 
 DIRS = [
     "inbox",

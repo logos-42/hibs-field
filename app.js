@@ -1,5 +1,5 @@
 /* ============================================================================
-   HUSHFUSION · 交互(零依赖原生 JS)
+   HIBS FIELD · 交互(零依赖原生 JS)
    职责:语言切换(data-zh/data-en + localStorage) · 标签切换 · 文档区(侧栏三本账 +
         本页目录 + 滚动高亮 + 上一本/下一本) · 复制反馈 · 滚动揭示 · 移动端导航
    纪律:第一行加 .js;任何依赖 JS 的东西在没有 JS 时必须优雅退化
@@ -10,13 +10,13 @@ document.documentElement.classList.add('js');
   'use strict';
 
   /* ── 语言切换 ───────────────────────────────────────────────────────── */
-  var LANG_KEY = 'hushfusion-lang';
+  var LANG_KEY = 'hibs-field-lang';
   var currentLang = 'zh';   // 仅供 JS 自己生成的提示语(投递表单状态)选语言用
 
   /* ── 白天 / 黑夜 ───────────────────────────────────────────────────── */
   // 默认夜;显式选择存 localStorage,<head> 的内联脚本负责在首帧之前定色。
   // 颜色全在 style.css 的令牌里(:root = 夜,[data-theme="light"] = 昼),这里只切属性。
-  var THEME_KEY = 'hushfusion-theme';
+  var THEME_KEY = 'hibs-field-theme';
   var THEME_META = document.querySelector('meta[name="theme-color"]');
   var THEME_COLOR = { dark: '#0E1E05', light: '#C9DDD5' };
   var themeBtns = document.querySelectorAll('[data-theme-toggle]');
@@ -225,7 +225,7 @@ document.documentElement.classList.add('js');
 
     // 记住上一次读的那一本(与主题 / 语言同一种 localStorage 口径)。
     // 地址栏里的 #doc-* 优先级更高 —— 别人分享的链接一定落在被分享的那一本。
-    var DOC_KEY = 'hushfusion-doc';
+    var DOC_KEY = 'hibs-field-doc';
     var savedDoc = null;
     try { savedDoc = localStorage.getItem(DOC_KEY); } catch (e) { savedDoc = null; }
 
@@ -515,7 +515,7 @@ document.documentElement.classList.add('js');
       data.message
     ].join('\n');
     return 'mailto:' + applyCfg.to
-      + '?subject=' + encodeURIComponent('HUSHFUSION 投递 · ' + data.name)
+      + '?subject=' + encodeURIComponent('HIBS FIELD 投递 · ' + data.name)
       + '&body=' + encodeURIComponent(body);
   }
 

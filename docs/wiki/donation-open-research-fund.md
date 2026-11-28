@@ -46,12 +46,12 @@ tags: [funding, smart-contract, base, governance, donation]
 
 ## 合约要点(v1 = 只做 vault)
 
-- `HushFusionDonationVault`:`Pausable` + `AccessControl`(GOVERNOR 只授当前 Safe;PAUSER 建议分离;GUARDIAN 可选);`receive()` / `donate(uint8 bucket)`;`snapshot()` 一次 `eth_call` 拿总额 + 笔数 + 分桶
+- `HibsFieldDonationVault`:`Pausable` + `AccessControl`(GOVERNOR 只授当前 Safe;PAUSER 建议分离;GUARDIAN 可选);`receive()` / `donate(uint8 bucket)`;`snapshot()` 一次 `eth_call` 拿总额 + 笔数 + 分桶
 - 改址状态机:`treasury` + `pendingTreasury` + `treasuryEta` + `treasuryProposalHash`;`TREASURY_DELAY = 48 hours` **写死不可调**;`schedule`(GOVERNOR)→ `cancel`(到期前可撤)→ `execute`(到期后任何人);事件 `TreasuryChangeScheduled` / `TreasuryChangeCancelled` / `TreasuryChangeExecuted`
 - 待生效期间捐款**仍进旧 Safe**;页面必须同时显示旧地址 + 新地址 + 提案哈希 + ETA(状态 `treasury-pending`)
 - 桶:**0 未指定**,1 公开基础层 / 2 验证层 / 3 原型层 / 4 公共运营层。桶是**意向标记**,钱全进同一个 Safe —— 这句必须写在页面上
 - 不写进合约:代理、`delegatecall`、自毁、**单步改址**、任何 `string`/`bytes` 参数、任何票据 NFT、任何排行榜逻辑
-- 里程碑登记合约 `HushFusionMilestoneRegistry` 只定接口,**v1.1 再做**;「已用/余额」一律标注**多签声明**,不是链上事实
+- 里程碑登记合约 `HibsFieldMilestoneRegistry` 只定接口,**v1.1 再做**;「已用/余额」一律标注**多签声明**,不是链上事实
 
 ## 实测常量(2026-09-22,照抄可用)
 

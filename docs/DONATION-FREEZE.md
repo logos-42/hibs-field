@@ -1,4 +1,4 @@
-# HUSHFUSION 公开支持 / Open Research Fund —— 设计冻结 v1.0
+# HIBS FIELD 公开支持 / Open Research Fund —— 设计冻结 v1.0
 
 | | |
 |:--|:--|

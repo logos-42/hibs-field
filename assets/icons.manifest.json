@@ -1,6 +1,6 @@
 {
   "note": "图标产物索引(与海报切片分开放:那是 assets/manifest.json)。两个源图、两个脚本、两份索引 —— 重跑任何一边都不会盖掉另一边。",
-  "source": "/Users/apple/Downloads/hushfusion_raw/internal_sources/logo/logo-wave-1254.png",
+  "source": "/Users/apple/Downloads/hibs-field_raw/internal_sources/logo/logo-wave-1254.png",
   "source_sha256": "bb25bf8911fa095ae3ef06a6348525b9f91fb96724ca050e8cb0bb341dc116e5",
   "source_size": [
     1254,

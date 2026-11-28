@@ -1,7 +1,7 @@
 /* ============================================================================
-   HUSHFUSION · 投递后台
+   HIBS FIELD · 投递后台
    ---------------------------------------------------------------------------
-   站点(https://hushfusion.pages.dev)的投递表单 POST 到这里 → 校验 → 用
+   站点(https://hibs-field.pages.dev)的投递表单 POST 到这里 → 校验 → 用
    Cloudflare Email Service 的 send_email 绑定把信件投到「投递邮箱」。
 
    投递邮箱不写死在本文件里:它来自部署时注入的 APPLY_TO,
@@ -95,7 +95,7 @@ function classify(err) {
 /* ── 信件 ─────────────────────────────────────────────────────────────── */
 
 function buildNotice(env, d, meta) {
-  const subject = `[HUSHFUSION 投递] ${d.name}`;
+  const subject = `[HIBS FIELD 投递] ${d.name}`;
   const rows = [
     ['称呼', d.name],
     ['邮箱', d.email],
@@ -103,7 +103,7 @@ function buildNotice(env, d, meta) {
     ['语言', d.lang === 'en' ? 'EN' : '中文'],
   ];
   const text = [
-    '有人通过 hushfusion.pages.dev 投递:',
+    '有人通过 hibs-field.pages.dev 投递:',
     '',
     ...rows.map(([k, v]) => `${k}: ${v}`),
     '',
@@ -115,7 +115,7 @@ function buildNotice(env, d, meta) {
   ].join('\n');
 
   const html = `<div style="font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;line-height:1.7;color:#111">
-  <p>有人通过 <b>hushfusion.pages.dev</b> 投递:</p>
+  <p>有人通过 <b>hibs-field.pages.dev</b> 投递:</p>
   <table cellpadding="6" cellspacing="0" style="border-collapse:collapse">
     ${rows.map(([k, v]) => `<tr><td style="color:#666">${escapeHtml(k)}</td><td>${escapeHtml(v)}</td></tr>`).join('')}
   </table>
@@ -126,7 +126,7 @@ function buildNotice(env, d, meta) {
 
   return env.EMAIL.send({
     to: env.APPLY_TO,
-    from: { email: env.APPLY_FROM, name: env.APPLY_FROM_NAME || 'HUSHFUSION' },
+    from: { email: env.APPLY_FROM, name: env.APPLY_FROM_NAME || 'HIBS FIELD' },
     replyTo: d.email,
     subject,
     text,
@@ -145,7 +145,7 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
 
     if (url.pathname === '/api/health') {
-      return json({ ok: true, service: 'hushfusion-apply' }, 200, cors);
+      return json({ ok: true, service: 'hibs-field-apply' }, 200, cors);
     }
     if (url.pathname !== '/api/apply') {
       return json({ ok: false, code: 'not_found' }, 404, cors);
