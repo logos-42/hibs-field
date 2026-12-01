@@ -83,6 +83,10 @@ FIGURES = [
      "moire-gate-gaps.png",
      "四道门的缺口：场门 / 载流门 / 片超流密度门 / 制冷门",
      "Gaps of the four gates: field / sheet current / superfluid density / cryogenics"),
+    ("artifacts/twoflowring_gravity/fig_gravity_field.png",
+     "hopf-gravity-field.png",
+     "Hopf 纤维反引力场：目标区 Q_A 起伏能量与抹平进展 η 的几何扫描",
+     "Antigravity field from Hopf fibers: target-region Q_A and flattening progress η"),
 ]
 
 # 不进站的图:理由写在 note 里(公开页不放未核实的报价)

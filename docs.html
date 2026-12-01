@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>文档 · HIBS FIELD 无念场</title>
-<meta name="description" content="文档区:①控制引力场的代数系统(基元=起伏能量二次型,布尔=层状区域族)②反引力场约束稳态自维持环(装置设计与其三道硬门)③魔角石墨烯场天花板(把 1° 石墨烯当线圈用,密度/功率/μ 窗口会变成什么)④声子能帮上什么(常规超导的场 ≈ 1.84 × T_c,量级换算)。左侧切换,共四项,每项可深链。">
+<meta name="description" content="文档区:八本账 —— 控制引力场的代数系统、反引力场约束环、魔角石墨烯场天花板、声子、外部文献地图、μ 动力学、Hopf 纤维反引力场、paper3 v1.9 格点质量间隙。左侧切换,每项可深链。">
 <link rel="icon" href="icons/favicon-32.png" sizes="32x32" data-icon="favicon">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" data-icon="apple">
 <meta name="theme-color" content="#0E1E05" id="theme-color">
 <script>/* 主题先定再上色:避免加载瞬间闪另一种主题(默认夜,显式选过就按存的来) */try{if(localStorage.getItem('hibs-field-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 
@@ -42,15 +42,15 @@
 
 <main>
 
-  <!-- ◆ 文档区:序厅 + 侧边栏切换(目录:四项) -->
+  <!-- ◆ 文档区:序厅 + 侧边栏切换(目录:八项) -->
   <section class="band" id="docs">
     <div class="section-head reveal">
       <p class="kicker" data-zh="— Docs · 文档区" data-en="— Docs · Documents">— Docs · 文档区</p>
       <h1 class="display" data-zh="文档" data-en="Docs">文档</h1>
       <p class="lede"
-         data-zh="这里是目录:左侧切换,每一项都有自己的地址,可以直接分享。前三项来自本仓的形式化与数值验证,第四项&lt;strong&gt;声子&lt;/strong&gt;是量级换算,第五项是&lt;strong&gt;外部文献地图&lt;/strong&gt;,第六项&lt;strong&gt;μ 动力学&lt;/strong&gt;回到形式化 + 数值验证 —— 三类内容的证据强度不一样,每一项开头都写明了。第七项<strong>Hopf 纤维产生的反引力场</strong>与前三项同级,给的是<strong>几何要求</strong>:链接的 Hopf 纤维对的半径与平面要对齐到什么程度,引力场才做得出来。"
-         data-en="Four ledgers live here. Switch on the left; each ledger has its own URL and can be shared directly. The first three come from this repository's formalisation and numerical checks; the fourth — &lt;strong&gt;phonons&lt;/strong&gt; — is order-of-magnitude arithmetic, the fifth is an &lt;strong&gt;external literature map&lt;/strong&gt;, and the sixth — &lt;strong&gt;μ dynamics&lt;/strong&gt; — returns to formalisation plus numerical checks; the three kinds of evidence differ, and each entry says so at the top. The seventh, &lt;strong&gt;the gravity field the Hopf-fiber produces&lt;/strong&gt;, is on the same footing as the first three and delivers a &lt;strong&gt;geometric requirement&lt;/strong&gt;: how closely the a linked pair of Hopf fibers' radii and planes must line up before the gravity field can be produced."
-         data-html="1">这里是目录:左侧切换,每一项都有自己的地址,可以直接分享。前三项来自本仓的形式化与数值验证,第四项<strong>声子</strong>是量级换算,第五项是<strong>外部文献地图</strong>,第六项<strong>μ 动力学</strong>回到形式化 + 数值验证 —— 三类内容的证据强度不一样,每一项开头都写明了。第七项<strong>Hopf 纤维产生的反引力场</strong>与前三项同级,给的是<strong>几何要求</strong>:链接的 Hopf 纤维对的半径与平面要对齐到什么程度,引力场才做得出来。</p>
+         data-zh="这里是目录:左侧切换,每一项都有自己的地址,可以直接分享。前三项、第六至第八项来自本仓的形式化与数值验证,第四项&lt;strong&gt;声子&lt;/strong&gt;是量级换算,第五项是&lt;strong&gt;外部文献地图&lt;/strong&gt; —— 三类内容的证据强度不一样,每一项开头都写明了。第七项&lt;strong&gt;Hopf 纤维产生的反引力场&lt;/strong&gt;给的是&lt;strong&gt;几何要求&lt;/strong&gt;;第八项&lt;strong&gt;paper3 v1.9 格点质量间隙&lt;/strong&gt;按最新 Lean 推导改写:间隙由散度与整数通量给出,&lt;strong&gt;不依赖计数公设&lt;/strong&gt;。"
+         data-en="Eight ledgers live here. Switch on the left; each ledger has its own URL and can be shared directly. Entries 1–3 and 6–8 come from this repository's formalisation and numerical checks; the fourth — &lt;strong&gt;phonons&lt;/strong&gt; — is order-of-magnitude arithmetic, the fifth is an &lt;strong&gt;external literature map&lt;/strong&gt;. The three kinds of evidence differ, and each entry says so at the top. Entry 07, &lt;strong&gt;the gravity field from Hopf fibers&lt;/strong&gt;, gives the &lt;strong&gt;geometric requirement&lt;/strong&gt;; entry 08, &lt;strong&gt;paper3 v1.9 lattice mass gap&lt;/strong&gt;, follows the latest Lean derivation: the gap comes from divergence and integer flux, &lt;strong&gt;not from the counting postulate&lt;/strong&gt;."
+         data-html="1">这里是目录:左侧切换,每一项都有自己的地址,可以直接分享。前三项、第六至第八项来自本仓的形式化与数值验证,第四项<strong>声子</strong>是量级换算,第五项是<strong>外部文献地图</strong> —— 三类内容的证据强度不一样,每一项开头都写明了。第七项<strong>Hopf 纤维产生的反引力场</strong>给的是<strong>几何要求</strong>;第八项<strong>paper3 v1.9 格点质量间隙</strong>按最新 Lean 推导改写:间隙由散度与整数通量给出,<strong>不依赖计数公设</strong>。</p>
     </div>
 
     <div class="docs" data-docs>
@@ -100,7 +100,13 @@
                 aria-selected="false" aria-controls="doc-hopf-fiber-gravity" data-doc="doc-hopf-fiber-gravity">
           <span class="doc-no">07</span>
           <span class="doc-name" data-zh="Hopf 纤维" data-en="Hopf Fiber">Hopf 纤维</span>
-          <span class="doc-meta" data-zh="引力场 · 6 表" data-en="Gravity field · 6 tables">引力场 · 6 表</span>
+          <span class="doc-meta" data-zh="引力场 · 6 表 · 1 图" data-en="Gravity field · 6 tables · 1 figure">引力场 · 6 表 · 1 图</span>
+        </button>
+        <button class="doc-tab" type="button" role="tab" id="tab-lattice-gap"
+                aria-selected="false" aria-controls="doc-lattice-gap" data-doc="doc-lattice-gap">
+          <span class="doc-no">08</span>
+          <span class="doc-name" data-zh="格点质量间隙" data-en="Lattice Mass Gap">格点质量间隙</span>
+          <span class="doc-meta" data-zh="paper3 v1.9 · 零 sorry" data-en="paper3 v1.9 · zero sorry">paper3 v1.9 · 零 sorry</span>
         </button>
         </nav>
         </div><!-- /.doc-ledgers -->
@@ -1190,6 +1196,10 @@
               <tbody><tr><td>只有外侧 Hopf 纤维(Cu)</td><td><span class=mono>3.6875e+02</span></td><td>—(基线)</td></tr><tr><td>只有内侧 Hopf 纤维(H)</td><td><span class=mono>1.1055e+04</span></td><td>—</td></tr><tr><td>两条 Hopf 纤维,半径 0.60 / 0.35(按场反位形挑的)</td><td><span class=mono>7.9407e+03</span></td><td><strong><span class=mono>−20.53</span></strong></td></tr><tr><td><strong>两条 Hopf 纤维,半径相同、反向链接</strong></td><td><span class=mono>0.000e+00</span></td><td><strong><span class=mono>1.000000</span></strong></td></tr></tbody>
             </table>
           </div>
+          <figure class="doc-figure reveal" style="margin-top:clamp(24px,3.4vw,38px)">
+            <img src="assets/art/hopf-gravity-field.png?v=21" width="1400" height="543" alt="Hopf 纤维反引力场的 Q_A 与 η 几何扫描" style="width:100%;height:auto;display:block">
+            <figcaption data-zh="图:目标区起伏能量 Q_A 与抹平进展 η 的几何扫描。来源:Hibs-Physics 归档数值,已导入站点图像台账。" data-en="Figure: geometric sweep of target-region Q_A and flattening progress η. Source: archived Hibs-Physics numerics, recorded in the site figure manifest.">图:目标区起伏能量 Q_A 与抹平进展 η 的几何扫描。来源:Hibs-Physics 归档数值,已导入站点图像台账。</figcaption>
+          </figure>
           <p class="section-lede reveal" data-html="1" data-zh="两件事都要看清楚。第一,&lt;strong&gt;同半径加反向链接,空间流精确抵消&lt;/strong&gt;(起伏能量归零、η = 1),此时按框架的递推一步就 μ = 1,目标区内引力响应为 0。第二,&lt;strong&gt;按场反位形挑的那对半径(0.60 与 0.35)在目标区 η 是负的(−20.53)&lt;/strong&gt;:加上第二环反而让流动更不均匀 —— 它确实在抵消,只是远远不够,所以那套几何一点引力关闭都拿不到。" data-en="Two things deserve attention. First, &lt;strong&gt;equal radii with opposite linking cancel the space flow exactly&lt;/strong&gt; (fluctuation energy zero, η = 1), and one step of the framework's recursion then gives μ = 1, i.e. zero gravity response inside the target region. Second, &lt;strong&gt;the radius pair chosen for field reversal (0.60 and 0.35) has a negative η = −20.53&lt;/strong&gt; in that region: adding the second ring makes the flow &lt;em&gt;less&lt;/em&gt; uniform. It does cancel — just far too little — so that geometry buys no gravity shutdown at all.">两件事都要看清楚。第一,<strong>同半径加反向链接,空间流精确抵消</strong>(起伏能量归零、η = 1),此时按框架的递推一步就 μ = 1,目标区内引力响应为 0。第二,<strong>按场反位形挑的那对半径(0.60 与 0.35)在目标区 η 是负的(−20.53)</strong>:加上第二环反而让流动更不均匀 —— 它确实在抵消,只是远远不够,所以那套几何一点引力关闭都拿不到。</p>
           <div class="table-wrap reveal" style="margin-top:clamp(24px,3.4vw,38px)">
             <table class="doc">
@@ -1266,6 +1276,79 @@
           </p>
       </article>
 
+      <!-- ══ 08 · 格点质量间隙(paper3 v1.9) ═══════════════════════════════ -->
+      <article class="doc-pane" id="doc-lattice-gap" data-doc-pane="doc-lattice-gap"
+               role="tabpanel" aria-labelledby="tab-lattice-gap" tabindex="0" hidden>
+
+        <section class="band">
+          <nav class="crumbs reveal" aria-label="面包屑">
+            <a href="docs.html" data-zh="文档" data-en="Docs">文档</a>
+            <span class="crumbs-sep" aria-hidden="true">/</span>
+            <span data-zh="08 · 格点质量间隙" data-en="08 · Lattice Mass Gap">08 · 格点质量间隙</span>
+          </nav>
+          <div class="section-head reveal">
+            <p class="kicker">— Doc 08 · paper3 v1.9 · Lean 零 sorry</p>
+            <h2 class="display" data-zh="格点质量间隙" data-en="Lattice Mass Gap">格点质量间隙</h2>
+            <p class="section-lede" data-html="1" data-zh="这一册按 2026-11-30 的最新推导改写。间隙不再由计数公设 MG1 推出:主线是流动空间 + 散度 ⇒ 格点高斯定律 + 整数通量 ⇒ 无散度构型能量 ∈ &lt;span class=mono&gt;{0,4,6,…}&lt;/span&gt; ⇒ 谱 &lt;span class=mono&gt;{0} ∪ [Δ,∞)&lt;/span&gt;,&lt;span class=mono&gt;Δ = 2g²/a&lt;/span&gt;。这条链不出现 &lt;span class=mono&gt;N&lt;/span&gt;,也不出现 &lt;span class=mono&gt;M₀&lt;/span&gt;。"
+               data-en="This entry follows the latest 2026-11-30 derivation. The gap no longer follows from the counting postulate MG1. The main line is: flowing space plus divergence ⇒ lattice Gauss law plus integer flux ⇒ divergence-free configuration energies in &lt;span class=mono&gt;{0,4,6,…}&lt;/span&gt; ⇒ spectrum &lt;span class=mono&gt;{0} ∪ [Δ,∞)&lt;/span&gt; with &lt;span class=mono&gt;Δ = 2g²/a&lt;/span&gt;. Neither &lt;span class=mono&gt;N&lt;/span&gt; nor &lt;span class=mono&gt;M₀&lt;/span&gt; appears in this chain.">这一册按 2026-11-30 的最新推导改写。间隙不再由计数公设 MG1 推出:主线是流动空间 + 散度 ⇒ 格点高斯定律 + 整数通量 ⇒ 无散度构型能量 ∈ <span class=mono>{0,4,6,…}</span> ⇒ 谱 <span class=mono>{0} ∪ [Δ,∞)</span>,<span class=mono>Δ = 2g²/a</span>。这条链不出现 <span class=mono>N</span>,也不出现 <span class=mono>M₀</span>。</p>
+          </div>
+        </section>
+
+        <section class="band" id="gap-chain">
+          <div class="section-head reveal">
+            <p class="kicker">— 01 · 链条</p>
+            <h2 class="section-title" data-zh="间隙从哪里来" data-en="Where the gap comes from">间隙从哪里来</h2>
+          </div>
+          <div class="table-wrap reveal" style="margin-top:clamp(24px,3.4vw,38px)">
+            <table class="doc">
+              <caption data-zh="GP1–GP4 + HC1–HC2:每一环都是定理或显式前提" data-en="GP1–GP4 + HC1–HC2: every link is a theorem or an explicit premise">GP1–GP4 + HC1–HC2:每一环都是定理或显式前提</caption>
+              <thead><tr><th>环节</th><th>内容</th></tr></thead>
+              <tbody><tr><td>GP1 / GP2</td><td>无散度构型的能量为偶数,且非零时至少为 4。</td></tr><tr><td><strong>GP3</strong></td><td><strong>间隙定理:能量 ∈ {0} ∪ {4,6,8,…},谱为 {0} ∪ [Δ,∞),Δ = 2g²/a。</strong></td></tr><tr><td>GP4</td><td>间隙被某个构型实际取到,不是空区间。</td></tr><tr><td><strong>HC1 / HC2</strong></td><td><strong>弦定理:能量 ≥ 曼哈顿距离,且下界可取到 ⇒ V(R) ≥ (g²/2a)R。</strong></td></tr></tbody>
+            </table>
+          </div>
+          <p class="section-lede reveal" data-html="1" data-zh="论文里说得很直白:这条链是&lt;strong&gt;散度 + 紧致隐角 ⇒ 格点高斯 + 整数通量 ⇒ 间隙&lt;/strong&gt;。计数律被降级为「只用于经验阶梯的质量识别」,不再冒充间隙的前提。"
+             data-en="The paper is explicit: the chain is &lt;strong&gt;divergence plus compact hidden angle ⇒ lattice Gauss plus integer flux ⇒ gap&lt;/strong&gt;. The counting law is demoted to a mass-identification device for the empirical ladder; it is no longer presented as a premise of the gap.">论文里说得很直白:这条链是<strong>散度 + 紧致隐角 ⇒ 格点高斯 + 整数通量 ⇒ 间隙</strong>。计数律被降级为「只用于经验阶梯的质量识别」,不再冒充间隙的前提。</p>
+        </section>
+
+        <section class="band" id="gap-lean">
+          <div class="section-head reveal">
+            <p class="kicker">— 02 · Lean</p>
+            <h2 class="section-title" data-zh="形式化到什么程度" data-en="What is formalised">形式化到什么程度</h2>
+          </div>
+          <dl class="spec-list reveal">
+            <div><dt>SpiralLattice/</dt><dd data-zh="Lean 4.36 核心库、零 Mathlib;13 条主定理零 sorry、零 admit、零自定义 axiom。只依赖 propext / Classical.choice / Quot.sound。"
+                    data-en="Lean 4.36 core library, no Mathlib; 13 main theorems, zero sorry, zero admit, no custom axioms. Only propext / Classical.choice / Quot.sound.">Lean 4.36 核心库、零 Mathlib;13 条主定理零 sorry、零 admit、零自定义 axiom。只依赖 propext / Classical.choice / Quot.sound。</dd></div>
+            <div><dt data-zh="已发布" data-en="Published">已发布</dt><dd data-html="1" data-zh="aiXiv &lt;span class=mono&gt;aixiv.261008.000006&lt;/span&gt; 现行版 &lt;strong&gt;v1.9&lt;/strong&gt;(2026-11-30,record id 2116,Under Review);站上 PDF 与本地逐字节一致。"
+                    data-en="aiXiv &lt;span class=mono&gt;aixiv.261008.000006&lt;/span&gt;, current &lt;strong&gt;v1.9&lt;/strong&gt; (2026-11-30, record id 2116, Under Review); the posted PDF matches the local file byte for byte.">aiXiv <span class=mono>aixiv.261008.000006</span> 现行版 <strong>v1.9</strong>(2026-11-30,record id 2116,Under Review);站上 PDF 与本地逐字节一致。</dd></div>
+            <div><dt data-zh="可复核" data-en="Reproducible">可复核</dt><dd data-zh="lake build 20 jobs 全绿;#print axioms 逐条复验;英文 45 页 / 中文 25 页 tectonic 零 error、零缺字形。"
+                    data-en="lake build: 20 jobs green; #print axioms checked theorem by theorem; English 45 pages and Chinese 25 pages compiled with zero errors and no missing glyphs.">lake build 20 jobs 全绿;#print axioms 逐条复验;英文 45 页 / 中文 25 页 tectonic 零 error、零缺字形。</dd></div>
+          </dl>
+        </section>
+
+        <section class="band" id="gap-bounds">
+          <div class="section-head reveal">
+            <p class="kicker">— 03 · 边界</p>
+            <h2 class="section-title" data-zh="这条链给了什么,没给什么" data-en="What this chain does and does not give">这条链给了什么,没给什么</h2>
+          </div>
+          <dl class="spec-list reveal">
+            <div><dt data-zh="不给 1.6 GeV" data-en="No 1.6 GeV">不给 1.6 GeV</dt><dd data-zh="定理给的是 Δ = 2g²/a 与线性弦张力,不给质量标度;把 Δ 读成观测胶球质量是另一层输入。"
+                    data-en="The theorem gives Δ = 2g²/a and a linear string tension, not a mass scale; reading Δ as the observed glueball mass is a separate input.">定理给的是 Δ = 2g²/a 与线性弦张力,不给质量标度;把 Δ 读成观测胶球质量是另一层输入。</dd></div>
+            <div><dt data-zh="两条不能同真" data-en="Two laws cannot both hold">两条不能同真</dt><dd data-zh="定理给 m ∝ N,阶梯假设 m² ∝ N;两者不可同真。阶梯 χ² = 19.6/5 且被随机谱追平, MG1 只当经验识别。"
+                    data-en="The theorem gives m ∝ N while the ladder assumes m² ∝ N; both cannot be true. The ladder has χ² = 19.6/5 and is matched by random spectra; MG1 is only an empirical identifier.">定理给 m ∝ N,阶梯假设 m² ∝ N;两者不可同真。阶梯 χ² = 19.6/5 且被随机谱追平, MG1 只当经验识别。</dd></div>
+            <div><dt data-zh="未形式化的输入" data-en="Unformalised inputs">未形式化的输入</dt><dd data-zh="紧致角 ⇒ 整数通量是标准量子力学,尚未形式化;格点是正则化而非被测结构(与 LHAASO 洛伦兹界差约 10¹¹·⁵)。"
+                    data-en="Compact angle ⇒ integer flux is standard quantum mechanics, not yet formalised; the lattice is a regulator rather than measured structure (about 10¹¹·⁵ away from the LHAASO Lorentz bound).">紧致角 ⇒ 整数通量是标准量子力学,尚未形式化;格点是正则化而非被测结构(与 LHAASO 洛伦兹界差约 10¹¹·⁵)。</dd></div>
+            <div><dt data-zh="仍未做" data-en="Still open">仍未做</dt><dd data-zh="磁场项、弱耦合、连续极限、SU(3)、测度与反射正性均未在定理中闭合;不声称解决 Clay 版本的质量间隙猜想,也不声称禁闭。"
+                    data-en="Magnetic term, weak coupling, continuum limit, SU(3), measure and reflection positivity are not closed in the theorem; no claim of solving the Clay formulation or of confinement.">磁场项、弱耦合、连续极限、SU(3)、测度与反射正性均未在定理中闭合;不声称解决 Clay 版本的质量间隙猜想,也不声称禁闭。</dd></div>
+          </dl>
+        </section>
+
+          <p class="cite-links reveal" style="margin-top:clamp(28px,4vw,44px)">
+            <span class=mono style="color:var(--ink-3);font-size:12px;letter-spacing:1px" data-zh="来源 · SpiralLattice/ 的零 sorry 证明 + aiXiv v1.9" data-en="Source · zero-sorry proofs in SpiralLattice/ plus aiXiv v1.9">来源 · SpiralLattice/ 的零 sorry 证明 + aiXiv v1.9</span>
+            <a href="https://aixiv.science/papers/aixiv.261008.000006" target="_blank" rel="noopener">aiXiv v1.9</a>
+            <a href="https://github.com/logos-42/Hibs-Physics" rel="noopener" style="margin-left:18px">Hibs-Physics</a>
+          </p>
+      </article>
+
       </div><!-- /.doc-panes -->
     </div><!-- /.docs -->
   </section>
@@ -1301,6 +1384,6 @@
   <span>Antigravity Field Through Stillness.</span>
 </footer>
 
-<script src="app.js?v=20" defer></script>
+<script src="app.js?v=21" defer></script>
 </body>
 </html>

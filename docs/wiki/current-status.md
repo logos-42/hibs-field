@@ -2,7 +2,7 @@
 title: HIBS FIELD 无念场 当前状态
 source: session
 created: 2026-09-17
-last_confirmed: 2026-11-28
+last_confirmed: 2026-12-01
 audience: internal
 stage: draft
 tags: [status]
@@ -11,6 +11,7 @@ status: current
 
 ## 最近更新
 
+- **按 Lean/paper3 v1.9 重写下游站点(2026-12-01)**:需方指出站点进展已落后于 `ProjectionPhysics` 最新推导,要求按最新 Lean 结果重写并 push。① 四页同步:`progress.html` 新增理论侧 `#gap`,把“两套可复核结果”改为“理论 / 计算 / 设计三套”,可复核锚点只列已给数值(μ 硬上限 0.999780568036375、δ=1e−3/1e−4/1e−5 下限、`¹H@1T` 15.245186458200754 MHz、关闭步 165),未给数不推断;`index.html` 状态区与描述同步三套结果并改指向 `#gap`;`about.html` 增 paper3 v1.9 论文条目与 2026-11-30 时间线节点;`docs.html` 新增第 08 册 `doc-lattice-gap`。② 新口径:间隙 = 流动空间 + 散度 ⇒ 格点高斯 + 整数通量 ⇒ 能量 ∈ {0,4,6,…} ⇒ Δ=2g²/a、V(R)≥(g²/2a)R;链中无 N、无 M₀;MG1 降级为经验阶梯识别;m∝N 与 m²∝N 不可同真;给 Δ 不给 1.6 GeV。③ 图纸:`fig_gravity_field.png` 经 `tools/import_figures.py` 导入为 `assets/art/hopf-gravity-field.png`,第七册与进展页 `#ring` 配图,raw manifest 登记。④ 版本:五页 `?v=20 → 21`。⑤ 验收:`wiki_check` / `wiki_lint --strict=v2` / `raw_manifest_check` / `untracked_raw_check` 全绿,`provenance_check --ci` 全绿(完整模式因 `PROJECT_RAW_ROOT` 未设置而跳过 raw 解析,为既有环境限制),`import_figures --check` 10 张在册,真浏览器 `verify-site.mjs` **228/228**。⑥ 不部署;按需方要求提交并 push `master`。
 - **全站改名与定位改写(2026-11-28)**:需方要求 —— 英文名 **HIBS FIELD**(副标题 Antigravity Field),中文名 **无念场**,这是**反引力场项目**,不再是核聚变项目;图标不换;远程仓库与本地文件夹改为 `hibs-field`。
   ① Hopf 纤维口径替换(2026-11-28):「双流环 / 双环流」全局改为「Hopf 纤维」,第 07 册 id 改为 `doc-hopf-fiber-gravity`,进展页与关于页的技术方向、图注、来源表、manifest 同步;已归档数值保留,按 Hopf 纤维口径重述。
   ② 五页站点:品牌字、`<title>`、description、海报 alt、序厅、关于页 h1/自述/命名段、团队页加入标题、进展页边界句、文档页标题、全站页脚全部改新名;英文标语 `Controlled Fusion Through the Silence.` → `Antigravity Field Through Stillness.`;localStorage 键 `hushfusion-lang/theme/doc` → `hibs-field-lang/theme/doc`。

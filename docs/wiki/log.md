@@ -1,5 +1,15 @@
 # Wiki 日志
 
+## [2026-12-01] docs | paper3 v1.9 接入下游站点
+
+| 日期 | 类别 | 变更 | 说明 |
+|------|------|------|------|
+| 2026-12-01 | docs | 四页按 `ProjectionPhysics` 最新 Lean/paper3 v1.9 重写 | 需方指出站点进展落后于上游推导。理论侧链条改为“流动空间 + 散度 ⇒ 格点高斯 + 整数通量 ⇒ 能量 ∈ {0,4,6,…} ⇒ Δ=2g²/a、V(R)≥(g²/2a)R”;MG1 降级;m∝N 与 m²∝N 不可同真;给 Δ 不给 1.6 GeV。`progress.html` 新增 `#gap` 并把“两套”改“三套”;可复核锚点只列已给数值,未给数不推断。`index.html` 状态区与描述同步并链接 `#gap`;`about.html` 增 paper3 v1.9 论文条目与 2026-11-30 时间线节点;`docs.html` 新增第 08 册 `doc-lattice-gap`。 |
+| 2026-12-01 | asset | `fig_gravity_field.png` 导入站点并配图 | 加入 `tools/import_figures.py` 白名单,重放生成 `assets/art/hopf-gravity-field.png`(1400×543,sha256 386bc4f0da11…)与 `assets/figures.manifest.json`;第七册 `#hopf-result` 与进展页 `#ring` 插图;`manifests/raw_sources.csv` 登记 `fig-hopf-gravity-field`。 |
+| 2026-12-01 | chore | 五页资源版本 `?v=20 → 21`,门禁与推送 | `wiki_check` / `wiki_lint --strict=v2` / `raw_manifest_check` / `untracked_raw_check` / `provenance_check --ci` / `import_figures --check` 全绿;真浏览器 `verify-site.mjs` 228/228(深链 #doc-lattice-gap 通过)。完整 `provenance_check` 因本机未设 `PROJECT_RAW_ROOT` 无法解析 raw 文件,属既有环境限制。提交并 push `master`;不部署。 |
+
+---
+
 ## [2026-11-28] docs | README 目录树改为超链接列表
 
 | 日期 | 类别 | 变更 | 说明 |
